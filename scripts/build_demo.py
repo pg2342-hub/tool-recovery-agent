@@ -153,7 +153,8 @@ def case_table(res: dict) -> str:
     for c, cr, sr in zip(res["cases"], claude, scan):
         v = c["view"]
         bits = [f'{E(v["item"])}, {usd(v["value_usd"])}{", safety item" if v["safety_item"] else ""}',
-                f'{v["days_overdue"]} days overdue, {v["reminders_sent"]} reminders, '
+                f'{v["days_overdue"]} day{"" if v["days_overdue"] == 1 else "s"} overdue, '
+                f'{v["reminders_sent"]} reminder{"" if v["reminders_sent"] == 1 else "s"}, '
                 f'{"foreman asked day " + str(v["foreman_escalated_day"]) if v["foreman_escalated_day"] else "foreman not asked"}'
                 f'{", worker rotated off" if v["worker_status"] == "rotated_off" else ""}']
         for s in v["scans"]:
@@ -270,6 +271,7 @@ def build() -> str:
 <h2 id="evalh">The gate</h2>
 <p class="point">Before a pilot, the agent has to pick the right step on 40 fixed cases: 30 taken from the simulation and 10 written by hand with wording the simulation never uses. Select a square to read the case.</p>
 {verdict(res)}
+<p class="point">The first Claude run scored 36, 35 and 36. Every miss came from two follow-up rules the prompt left unstated: a safety item already with the foreman still gets one worker reminder, and the foreman is asked once before the agent waits. Both rules went into the prompt and the gate was rerun. Since that fix was found on these cases, a pilot adds fresh cases from the site's own records first.</p>
 <h2 id="sent">What the agent decided and wrote</h2>
 <p class="point">One example of each step from the simulated month, with Claude's reason and the message it drafted.</p>
 {examples(res)}

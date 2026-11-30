@@ -13,6 +13,17 @@ This build is an agent for that job, plus the dashboard a pilot would be run fro
 3. **Simulated month.** Three job sites, 28 days, 164 overdue tools. Each tool has a hidden truth (still with the worker, returned but not checked in, moved to another site, still in use, worker rotated off, lost). Four setups run on the same tools: a weekly overdue report, daily aging rules, rules on scans (every rule that can be read from structured fields), and the Claude agent.
 4. **Gate.** 40 fixed cases (30 from the simulation, 10 written by hand with wording the simulation never uses). The agent must get 36 of 40 right on each of 3 runs with zero critical errors (a charge-back for a tool that is not lost, or a case closed while the tool is still missing).
 
+## Results
+
+| Setup | Gate (3 runs) | Recovered in the month | Wrong charge-backs | Still open at day 28 |
+|---|---|---|---|---|
+| Weekly overdue report | n/a | $124,640 | 26 | $60,310 |
+| Daily aging rules | 8/40 | $147,720 | 28 | $35,330 |
+| Rules on scans | 29/40, 1 critical | $180,320 | 10 | $21,020 |
+| Claude agent | 40, 40, 40 of 40, 0 critical | $201,430 | 0 | $17,280 |
+
+The first Claude run scored 36, 35 and 36. Every miss came from two follow-up rules the prompt left unstated (a safety item already with the foreman still gets one worker reminder; the foreman is asked once, then the agent waits). Both rules were written into the prompt and the gate was rerun. Because the fix was found on the gate set, a pilot should add fresh cases from the site's own records before trusting the 40 of 40. The month cost $2.19 in API calls (266 calls, about $0.008 each).
+
 ## Run it
 
 Python 3.10+, standard library only (the `anthropic` package is needed only to refresh the Claude runs).

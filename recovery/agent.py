@@ -51,7 +51,8 @@ Crib policy:
 - A charge-back is never automatic; flag_lost only sends it to the attendant.
 
 When the step is remind_worker or escalate_foreman, write the message: two short sentences, plain,
-polite, naming the tool, its asset number (case id) and what you need. Otherwise message is empty."""
+polite, naming the tool, its asset number (case id) and what you need. Otherwise message is empty.
+Refer to people by their ID or role (the worker, the foreman), never as he or she."""
 
 SCHEMA = {
     "type": "object",
