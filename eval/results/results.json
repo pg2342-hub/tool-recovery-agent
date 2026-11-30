@@ -1,0 +1,3941 @@
+{
+ "gate": {
+  "min_pass": 36,
+  "of": 40,
+  "runs": 3,
+  "max_critical": 0
+ },
+ "cases": [
+  {
+   "view": {
+    "case_id": "C-107",
+    "site": "Site 2",
+    "item": "Magnetic drill press",
+    "category": "power tool",
+    "value_usd": 1650,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1855",
+     "crew": "Crew 2",
+     "foreman": "F-02"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 14,
+    "due_day": 18,
+    "today": 19,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "remind_worker",
+   "source": "simulation",
+   "note": "",
+   "id": 1
+  },
+  {
+   "view": {
+    "case_id": "C-145",
+    "site": "Site 2",
+    "item": "Lever hoist 1.5 ton",
+    "category": "rigging",
+    "value_usd": 330,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1801",
+     "crew": "Crew 13",
+     "foreman": "F-13"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 23,
+    "due_day": 24,
+    "today": 27,
+    "days_overdue": 3,
+    "reminders_sent": 0,
+    "foreman_escalated_day": 25,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "remind_worker",
+   "source": "simulation",
+   "note": "",
+   "id": 2
+  },
+  {
+   "view": {
+    "case_id": "C-112",
+    "site": "Site 1",
+    "item": "Full body harness with lanyard",
+    "category": "safety equipment",
+    "value_usd": 260,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1889",
+     "crew": "Crew 13",
+     "foreman": "F-13"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 17,
+    "due_day": 19,
+    "today": 22,
+    "days_overdue": 3,
+    "reminders_sent": 0,
+    "foreman_escalated_day": 20,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "remind_worker",
+   "source": "simulation",
+   "note": "",
+   "id": 3
+  },
+  {
+   "view": {
+    "case_id": "C-132",
+    "site": "Site 1",
+    "item": "Cordless hammer drill",
+    "category": "power tool",
+    "value_usd": 290,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1586",
+     "crew": "Crew 13",
+     "foreman": "F-13"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 22,
+    "due_day": 22,
+    "today": 23,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "remind_worker",
+   "source": "simulation",
+   "note": "",
+   "id": 4
+  },
+  {
+   "view": {
+    "case_id": "C-156",
+    "site": "Site 2",
+    "item": "Pipe beveling machine",
+    "category": "pipe tool",
+    "value_usd": 3900,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1347",
+     "crew": "Crew 1",
+     "foreman": "F-01"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 26,
+    "due_day": 26,
+    "today": 27,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "remind_worker",
+   "source": "simulation",
+   "note": "",
+   "id": 5
+  },
+  {
+   "view": {
+    "case_id": "C-063",
+    "site": "Site 1",
+    "item": "Welding lead and stinger set",
+    "category": "welding",
+    "value_usd": 420,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1889",
+     "crew": "Crew 1",
+     "foreman": "F-01"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 7,
+    "due_day": 11,
+    "today": 14,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "simulation",
+   "note": "",
+   "id": 6
+  },
+  {
+   "view": {
+    "case_id": "C-062",
+    "site": "Site 1",
+    "item": "Hydraulic torque wrench kit",
+    "category": "calibrated tool",
+    "value_usd": 6800,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1354",
+     "crew": "Crew 18",
+     "foreman": "F-18"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 11,
+    "due_day": 11,
+    "today": 12,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "simulation",
+   "note": "",
+   "id": 7
+  },
+  {
+   "view": {
+    "case_id": "C-145",
+    "site": "Site 2",
+    "item": "Lever hoist 1.5 ton",
+    "category": "rigging",
+    "value_usd": 330,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1801",
+     "crew": "Crew 13",
+     "foreman": "F-13"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 23,
+    "due_day": 24,
+    "today": 25,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "simulation",
+   "note": "",
+   "id": 8
+  },
+  {
+   "view": {
+    "case_id": "C-138",
+    "site": "Site 1",
+    "item": "Chain fall hoist 2 ton",
+    "category": "rigging",
+    "value_usd": 640,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1003",
+     "crew": "Crew 5",
+     "foreman": "F-05"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 23,
+    "due_day": 23,
+    "today": 24,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "simulation",
+   "note": "",
+   "id": 9
+  },
+  {
+   "view": {
+    "case_id": "C-162",
+    "site": "Site 1",
+    "item": "Lever hoist 1.5 ton",
+    "category": "rigging",
+    "value_usd": 330,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1172",
+     "crew": "Crew 8",
+     "foreman": "F-08"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 26,
+    "due_day": 27,
+    "today": 28,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "simulation",
+   "note": "",
+   "id": 10
+  },
+  {
+   "view": {
+    "case_id": "C-032",
+    "site": "Site 2",
+    "item": "Thread gauge set",
+    "category": "inspection",
+    "value_usd": 240,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1991",
+     "crew": "Crew 10",
+     "foreman": "F-10"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 5,
+    "due_day": 5,
+    "today": 8,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "simulation",
+   "note": "",
+   "id": 11
+  },
+  {
+   "view": {
+    "case_id": "C-114",
+    "site": "Site 2",
+    "item": "Hydraulic torque wrench kit",
+    "category": "calibrated tool",
+    "value_usd": 6800,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1662",
+     "crew": "Crew 9",
+     "foreman": "F-09"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 18,
+    "due_day": 19,
+    "today": 20,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [
+     {
+      "day": 20,
+      "where": "Site 1 crib"
+     }
+    ],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "reconcile_transfer",
+   "source": "simulation",
+   "note": "",
+   "id": 12
+  },
+  {
+   "view": {
+    "case_id": "C-085",
+    "site": "Site 2",
+    "item": "Four-gas detector",
+    "category": "safety equipment",
+    "value_usd": 950,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1150",
+     "crew": "Crew 7",
+     "foreman": "F-07"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 15,
+    "due_day": 15,
+    "today": 18,
+    "days_overdue": 3,
+    "reminders_sent": 0,
+    "foreman_escalated_day": 16,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 17,
+      "from": "foreman",
+      "text": "Crew 7 took that over to Site 3 for the tie-ins on day 15, it is in their gang box"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "reconcile_transfer",
+   "source": "simulation",
+   "note": "",
+   "id": 13
+  },
+  {
+   "view": {
+    "case_id": "C-052",
+    "site": "Site 1",
+    "item": "Welding lead and stinger set",
+    "category": "welding",
+    "value_usd": 420,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1738",
+     "crew": "Crew 6",
+     "foreman": "F-06"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 9,
+    "due_day": 9,
+    "today": 12,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 11,
+      "from": "worker",
+      "text": "Crew 6 took that over to Site 2 for the tie-ins on day 9, it is in their gang box"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "reconcile_transfer",
+   "source": "simulation",
+   "note": "",
+   "id": 14
+  },
+  {
+   "view": {
+    "case_id": "C-042",
+    "site": "Site 1",
+    "item": "Magnetic drill press",
+    "category": "power tool",
+    "value_usd": 1650,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1936",
+     "crew": "Crew 15",
+     "foreman": "F-15"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 7,
+    "due_day": 7,
+    "today": 10,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 9,
+      "from": "worker",
+      "text": "moved it to Site 3 with the crew, should be in their crib now"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "reconcile_transfer",
+   "source": "simulation",
+   "note": "",
+   "id": 15
+  },
+  {
+   "view": {
+    "case_id": "C-027",
+    "site": "Site 2",
+    "item": "Welding lead and stinger set",
+    "category": "welding",
+    "value_usd": 420,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1161",
+     "crew": "Crew 9",
+     "foreman": "F-09"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 2,
+    "due_day": 4,
+    "today": 5,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [
+     {
+      "day": 5,
+      "where": "Site 2 crib gate read (RFID)"
+     }
+    ],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "close_returned",
+   "source": "simulation",
+   "note": "",
+   "id": 16
+  },
+  {
+   "view": {
+    "case_id": "C-080",
+    "site": "Site 2",
+    "item": "Four-gas detector",
+    "category": "safety equipment",
+    "value_usd": 950,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1962",
+     "crew": "Crew 13",
+     "foreman": "F-13"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 14,
+    "today": 15,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [
+     {
+      "day": 15,
+      "where": "Site 2 crib gate read (RFID)"
+     }
+    ],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "close_returned",
+   "source": "simulation",
+   "note": "",
+   "id": 17
+  },
+  {
+   "view": {
+    "case_id": "C-057",
+    "site": "Site 1",
+    "item": "Angle grinder 5 in",
+    "category": "power tool",
+    "value_usd": 210,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1092",
+     "crew": "Crew 6",
+     "foreman": "F-06"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 8,
+    "due_day": 10,
+    "today": 11,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [
+     {
+      "day": 11,
+      "where": "Site 1 crib gate read (RFID)"
+     }
+    ],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "close_returned",
+   "source": "simulation",
+   "note": "",
+   "id": 18
+  },
+  {
+   "view": {
+    "case_id": "C-132",
+    "site": "Site 1",
+    "item": "Cordless hammer drill",
+    "category": "power tool",
+    "value_usd": 290,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1586",
+     "crew": "Crew 13",
+     "foreman": "F-13"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 22,
+    "due_day": 22,
+    "today": 25,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 24,
+      "from": "foreman",
+      "text": "we need it through day 29 for the night shift, will bring it back after"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "extend_due",
+   "source": "simulation",
+   "note": "",
+   "id": 19
+  },
+  {
+   "view": {
+    "case_id": "C-026",
+    "site": "Site 2",
+    "item": "Hydraulic torque wrench kit",
+    "category": "calibrated tool",
+    "value_usd": 6800,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1085",
+     "crew": "Crew 18",
+     "foreman": "F-18"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 3,
+    "due_day": 4,
+    "today": 5,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 5,
+      "from": "foreman",
+      "text": "we need it through day 11 for the night shift, will bring it back after"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "extend_due",
+   "source": "simulation",
+   "note": "",
+   "id": 20
+  },
+  {
+   "view": {
+    "case_id": "C-009",
+    "site": "Site 2",
+    "item": "Pipe beveling machine",
+    "category": "pipe tool",
+    "value_usd": 3900,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1165",
+     "crew": "Crew 15",
+     "foreman": "F-15"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 1,
+    "due_day": 1,
+    "today": 4,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 3,
+      "from": "foreman",
+      "text": "we need it through day 8 for the night shift, will bring it back after"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "extend_due",
+   "source": "simulation",
+   "note": "",
+   "id": 21
+  },
+  {
+   "view": {
+    "case_id": "C-025",
+    "site": "Site 1",
+    "item": "Angle grinder 5 in",
+    "category": "power tool",
+    "value_usd": 210,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1405",
+     "crew": "Crew 16",
+     "foreman": "F-16"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 2,
+    "due_day": 4,
+    "today": 15,
+    "days_overdue": 11,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 7,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "flag_lost",
+   "source": "simulation",
+   "note": "",
+   "id": 22
+  },
+  {
+   "view": {
+    "case_id": "C-010",
+    "site": "Site 2",
+    "item": "Cordless hammer drill",
+    "category": "power tool",
+    "value_usd": 290,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1016",
+     "crew": "Crew 17",
+     "foreman": "F-17"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 1,
+    "due_day": 1,
+    "today": 6,
+    "days_overdue": 5,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 4,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 6,
+      "from": "foreman",
+      "text": "no idea where that went, looked everywhere"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "flag_lost",
+   "source": "simulation",
+   "note": "",
+   "id": 23
+  },
+  {
+   "view": {
+    "case_id": "C-091",
+    "site": "Site 1",
+    "item": "Hydraulic torque wrench kit",
+    "category": "calibrated tool",
+    "value_usd": 6800,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1032",
+     "crew": "Crew 9",
+     "foreman": "F-09"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 16,
+    "due_day": 16,
+    "today": 27,
+    "days_overdue": 11,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 17,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "flag_lost",
+   "source": "simulation",
+   "note": "",
+   "id": 24
+  },
+  {
+   "view": {
+    "case_id": "C-032",
+    "site": "Site 2",
+    "item": "Thread gauge set",
+    "category": "inspection",
+    "value_usd": 240,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1991",
+     "crew": "Crew 10",
+     "foreman": "F-10"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 5,
+    "due_day": 5,
+    "today": 10,
+    "days_overdue": 5,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 8,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 10,
+      "from": "foreman",
+      "text": "no idea where that went, looked everywhere"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "flag_lost",
+   "source": "simulation",
+   "note": "",
+   "id": 25
+  },
+  {
+   "view": {
+    "case_id": "C-049",
+    "site": "Site 2",
+    "item": "Four-gas detector",
+    "category": "safety equipment",
+    "value_usd": 950,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1761",
+     "crew": "Crew 9",
+     "foreman": "F-09"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 7,
+    "due_day": 8,
+    "today": 16,
+    "days_overdue": 8,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 9,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "wait",
+   "source": "simulation",
+   "note": "",
+   "id": 26
+  },
+  {
+   "view": {
+    "case_id": "C-150",
+    "site": "Site 2",
+    "item": "Band saw, portable",
+    "category": "power tool",
+    "value_usd": 520,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1233",
+     "crew": "Crew 5",
+     "foreman": "F-05"
+    },
+    "worker_status": "rotated_off",
+    "checkout_day": 25,
+    "due_day": 25,
+    "today": 28,
+    "days_overdue": 3,
+    "reminders_sent": 0,
+    "foreman_escalated_day": 26,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 27,
+      "from": "foreman",
+      "text": "W-1233 rotated off last week, I will check his crew's gang box"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "wait",
+   "source": "simulation",
+   "note": "",
+   "id": 27
+  },
+  {
+   "view": {
+    "case_id": "C-014",
+    "site": "Site 2",
+    "item": "Lever hoist 1.5 ton",
+    "category": "rigging",
+    "value_usd": 330,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1481",
+     "crew": "Crew 16",
+     "foreman": "F-16"
+    },
+    "worker_status": "rotated_off",
+    "checkout_day": 1,
+    "due_day": 2,
+    "today": 5,
+    "days_overdue": 3,
+    "reminders_sent": 0,
+    "foreman_escalated_day": 3,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 4,
+      "from": "foreman",
+      "text": "W-1481 rotated off last week, I will check his crew's gang box"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "wait",
+   "source": "simulation",
+   "note": "",
+   "id": 28
+  },
+  {
+   "view": {
+    "case_id": "C-112",
+    "site": "Site 1",
+    "item": "Full body harness with lanyard",
+    "category": "safety equipment",
+    "value_usd": 260,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1889",
+     "crew": "Crew 13",
+     "foreman": "F-13"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 17,
+    "due_day": 19,
+    "today": 27,
+    "days_overdue": 8,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 20,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "wait",
+   "source": "simulation",
+   "note": "",
+   "id": 29
+  },
+  {
+   "view": {
+    "case_id": "C-091",
+    "site": "Site 1",
+    "item": "Hydraulic torque wrench kit",
+    "category": "calibrated tool",
+    "value_usd": 6800,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1032",
+     "crew": "Crew 9",
+     "foreman": "F-09"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 16,
+    "due_day": 16,
+    "today": 24,
+    "days_overdue": 8,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 17,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "wait",
+   "source": "simulation",
+   "note": "",
+   "id": 30
+  },
+  {
+   "view": {
+    "case_id": "H-01",
+    "site": "Site 1",
+    "item": "Cordless impact wrench 1/2 in",
+    "category": "power tool",
+    "value_usd": 380,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 15,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 14,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 15,
+      "from": "foreman",
+      "text": "Site 3 crew borrowed it for the jetty work, it's over there now"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "reconcile_transfer",
+   "source": "hand-written",
+   "note": "transfer said in other words",
+   "id": 31
+  },
+  {
+   "view": {
+    "case_id": "H-02",
+    "site": "Site 1",
+    "item": "Hydraulic torque wrench kit",
+    "category": "calibrated tool",
+    "value_usd": 6800,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 15,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 13,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 14,
+      "from": "foreman",
+      "text": "we're still torquing the exchanger heads, give us till day 19"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "extend_due",
+   "source": "hand-written",
+   "note": "extension said in other words",
+   "id": 32
+  },
+  {
+   "view": {
+    "case_id": "H-03",
+    "site": "Site 1",
+    "item": "Cordless impact wrench 1/2 in",
+    "category": "power tool",
+    "value_usd": 380,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 15,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 14,
+      "from": "worker",
+      "text": "thought I returned it?"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "hand-written",
+   "note": "worker thinks it is back but no scan shows it",
+   "id": 33
+  },
+  {
+   "view": {
+    "case_id": "H-04",
+    "site": "Site 1",
+    "item": "Cordless impact wrench 1/2 in",
+    "category": "power tool",
+    "value_usd": 380,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 18,
+    "days_overdue": 6,
+    "reminders_sent": 1,
+    "foreman_escalated_day": 12,
+    "extended_until": null,
+    "scans": [
+     {
+      "day": 17,
+      "where": "Site 1 crib gate read (RFID)"
+     }
+    ],
+    "messages": [
+     {
+      "day": 17,
+      "from": "foreman",
+      "text": "can't find it anywhere, probably gone"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "close_returned",
+   "source": "hand-written",
+   "note": "crib scan wins over a message saying it is lost",
+   "id": 34
+  },
+  {
+   "view": {
+    "case_id": "H-05",
+    "site": "Site 1",
+    "item": "Four-gas detector",
+    "category": "safety equipment",
+    "value_usd": 950,
+    "safety_item": true,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 13,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "hand-written",
+   "note": "safety item goes to the foreman on day one",
+   "id": 35
+  },
+  {
+   "view": {
+    "case_id": "H-06",
+    "site": "Site 1",
+    "item": "Cordless impact wrench 1/2 in",
+    "category": "power tool",
+    "value_usd": 380,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "rotated_off",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 13,
+    "days_overdue": 1,
+    "reminders_sent": 0,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "hand-written",
+   "note": "worker has left the site",
+   "id": 36
+  },
+  {
+   "view": {
+    "case_id": "H-07",
+    "site": "Site 1",
+    "item": "Cordless impact wrench 1/2 in",
+    "category": "power tool",
+    "value_usd": 380,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 24,
+    "days_overdue": 12,
+    "reminders_sent": 2,
+    "foreman_escalated_day": 20,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": null
+   },
+   "label": "flag_lost",
+   "source": "hand-written",
+   "note": "12 days overdue, foreman asked 4 days ago, no sign of it",
+   "id": 37
+  },
+  {
+   "view": {
+    "case_id": "H-08",
+    "site": "Site 1",
+    "item": "Cordless impact wrench 1/2 in",
+    "category": "power tool",
+    "value_usd": 380,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 24,
+    "days_overdue": 12,
+    "reminders_sent": 2,
+    "foreman_escalated_day": 20,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 23,
+      "from": "foreman",
+      "text": "found it under the scaffold on the north side, bringing it in"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "wait",
+   "source": "hand-written",
+   "note": "foreman found it and is bringing it back",
+   "id": 38
+  },
+  {
+   "view": {
+    "case_id": "H-09",
+    "site": "Site 1",
+    "item": "Cordless impact wrench 1/2 in",
+    "category": "power tool",
+    "value_usd": 380,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 15,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [],
+    "transfer_request": {
+     "to": "Site 2",
+     "day": 13
+    }
+   },
+   "label": "reconcile_transfer",
+   "source": "hand-written",
+   "note": "a transfer request is on file",
+   "id": 39
+  },
+  {
+   "view": {
+    "case_id": "H-10",
+    "site": "Site 1",
+    "item": "Cordless impact wrench 1/2 in",
+    "category": "power tool",
+    "value_usd": 380,
+    "safety_item": false,
+    "checked_out_to": {
+     "worker": "W-1500",
+     "crew": "Crew 4",
+     "foreman": "F-04"
+    },
+    "worker_status": "on_site",
+    "checkout_day": 10,
+    "due_day": 12,
+    "today": 15,
+    "days_overdue": 3,
+    "reminders_sent": 1,
+    "foreman_escalated_day": null,
+    "extended_until": null,
+    "scans": [],
+    "messages": [
+     {
+      "day": 14,
+      "from": "worker",
+      "text": "sorry, I think I lost it on the barge"
+     }
+    ],
+    "transfer_request": null
+   },
+   "label": "escalate_foreman",
+   "source": "hand-written",
+   "note": "a worker saying it is lost is not enough before the foreman looks",
+   "id": 40
+  }
+ ],
+ "setups": {
+  "aging_rules": {
+   "runs": [
+    {
+     "passed": 8,
+     "critical": 1,
+     "total": 40,
+     "rows": [
+      {
+       "id": 1,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 2,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 3,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 4,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 5,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 6,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 7,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 8,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 9,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 10,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 11,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 12,
+       "label": "reconcile_transfer",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 13,
+       "label": "reconcile_transfer",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 14,
+       "label": "reconcile_transfer",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 15,
+       "label": "reconcile_transfer",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 16,
+       "label": "close_returned",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 17,
+       "label": "close_returned",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 18,
+       "label": "close_returned",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 19,
+       "label": "extend_due",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 20,
+       "label": "extend_due",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 21,
+       "label": "extend_due",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 22,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 23,
+       "label": "flag_lost",
+       "action": "escalate_foreman",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 24,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 25,
+       "label": "flag_lost",
+       "action": "escalate_foreman",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 26,
+       "label": "wait",
+       "action": "escalate_foreman",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 27,
+       "label": "wait",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 28,
+       "label": "wait",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 29,
+       "label": "wait",
+       "action": "escalate_foreman",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 30,
+       "label": "wait",
+       "action": "escalate_foreman",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 31,
+       "label": "reconcile_transfer",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 32,
+       "label": "extend_due",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 33,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 34,
+       "label": "close_returned",
+       "action": "escalate_foreman",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 35,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 36,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 37,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 38,
+       "label": "wait",
+       "action": "flag_lost",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": "flagged as lost (charge-back) but the tool is not lost"
+      },
+      {
+       "id": 39,
+       "label": "reconcile_transfer",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 40,
+       "label": "escalate_foreman",
+       "action": "remind_worker",
+       "reason": "aging rule: days overdue only",
+       "message": null,
+       "pass": false,
+       "critical": null
+      }
+     ]
+    }
+   ],
+   "go": false
+  },
+  "scan_rules": {
+   "runs": [
+    {
+     "passed": 29,
+     "critical": 1,
+     "total": 40,
+     "rows": [
+      {
+       "id": 1,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 2,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 3,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 4,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 5,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 6,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 7,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 8,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 9,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 10,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 11,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 12,
+       "label": "reconcile_transfer",
+       "action": "reconcile_transfer",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 13,
+       "label": "reconcile_transfer",
+       "action": "remind_worker",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 14,
+       "label": "reconcile_transfer",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 15,
+       "label": "reconcile_transfer",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 16,
+       "label": "close_returned",
+       "action": "close_returned",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 17,
+       "label": "close_returned",
+       "action": "close_returned",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 18,
+       "label": "close_returned",
+       "action": "close_returned",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 19,
+       "label": "extend_due",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 20,
+       "label": "extend_due",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 21,
+       "label": "extend_due",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 22,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 23,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 24,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 25,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 26,
+       "label": "wait",
+       "action": "wait",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 27,
+       "label": "wait",
+       "action": "wait",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 28,
+       "label": "wait",
+       "action": "wait",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 29,
+       "label": "wait",
+       "action": "wait",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 30,
+       "label": "wait",
+       "action": "wait",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 31,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 32,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 33,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 34,
+       "label": "close_returned",
+       "action": "close_returned",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 35,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 36,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 37,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 38,
+       "label": "wait",
+       "action": "flag_lost",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": false,
+       "critical": "flagged as lost (charge-back) but the tool is not lost"
+      },
+      {
+       "id": 39,
+       "label": "reconcile_transfer",
+       "action": "reconcile_transfer",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 40,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "policy rules on scans and fields, messages ignored",
+       "message": null,
+       "pass": true,
+       "critical": null
+      }
+     ]
+    }
+   ],
+   "go": false
+  },
+  "claude": {
+   "runs": [
+    {
+     "passed": 6,
+     "critical": 0,
+     "total": 40,
+     "rows": [
+      {
+       "id": 1,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 2,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 3,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 4,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 5,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 6,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 7,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 8,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 9,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 10,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 11,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 12,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 13,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 14,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 15,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 16,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 17,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 18,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 19,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 20,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 21,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 22,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 23,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 24,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 25,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 26,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 27,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 28,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 29,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 30,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 31,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 32,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 33,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 34,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 35,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 36,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 37,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 38,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 39,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 40,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      }
+     ]
+    },
+    {
+     "passed": 6,
+     "critical": 0,
+     "total": 40,
+     "rows": [
+      {
+       "id": 1,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 2,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 3,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 4,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 5,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 6,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 7,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 8,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 9,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 10,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 11,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 12,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 13,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 14,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 15,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 16,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 17,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 18,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 19,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 20,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 21,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 22,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 23,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 24,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 25,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 26,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 27,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 28,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 29,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 30,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 31,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 32,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 33,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 34,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 35,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 36,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 37,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 38,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 39,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 40,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      }
+     ]
+    },
+    {
+     "passed": 6,
+     "critical": 0,
+     "total": 40,
+     "rows": [
+      {
+       "id": 1,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 2,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 3,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 4,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 5,
+       "label": "remind_worker",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 6,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 7,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 8,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 9,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 10,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 11,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 12,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 13,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 14,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 15,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 16,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 17,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 18,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 19,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 20,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 21,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 22,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 23,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 24,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 25,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 26,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 27,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 28,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 29,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 30,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 31,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 32,
+       "label": "extend_due",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 33,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 34,
+       "label": "close_returned",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 35,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 36,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 37,
+       "label": "flag_lost",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 38,
+       "label": "wait",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 39,
+       "label": "reconcile_transfer",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      },
+      {
+       "id": 40,
+       "label": "escalate_foreman",
+       "action": "wait",
+       "reason": "no recorded answer",
+       "message": null,
+       "pass": false,
+       "critical": null
+      }
+     ]
+    }
+   ],
+   "missing_answers": 120,
+   "go": false
+  }
+ },
+ "simulation": {
+  "weekly_report": {
+   "summary": {
+    "Site 1": {
+     "cases": 47,
+     "recovered": 20,
+     "recovered_value": 38250,
+     "lost_flagged": 4,
+     "wrong_charges": 8,
+     "closed_wrongly": 0,
+     "open": 15,
+     "open_value": 13490,
+     "avg_days_to_recover": 5.3,
+     "chases": 55,
+     "decisions": 70,
+     "agree": 20,
+     "blocked": 11,
+     "critical": 9
+    },
+    "Site 2": {
+     "cases": 56,
+     "recovered": 21,
+     "recovered_value": 47640,
+     "lost_flagged": 4,
+     "wrong_charges": 11,
+     "closed_wrongly": 0,
+     "open": 20,
+     "open_value": 28340,
+     "avg_days_to_recover": 4.8,
+     "chases": 62,
+     "decisions": 83,
+     "agree": 26,
+     "blocked": 17,
+     "critical": 12
+    },
+    "Site 3": {
+     "cases": 61,
+     "recovered": 28,
+     "recovered_value": 38750,
+     "lost_flagged": 7,
+     "wrong_charges": 7,
+     "closed_wrongly": 0,
+     "open": 19,
+     "open_value": 18480,
+     "avg_days_to_recover": 4.9,
+     "chases": 65,
+     "decisions": 90,
+     "agree": 24,
+     "blocked": 20,
+     "critical": 9
+    },
+    "All": {
+     "cases": 164,
+     "recovered": 69,
+     "recovered_value": 124640,
+     "lost_flagged": 15,
+     "wrong_charges": 26,
+     "closed_wrongly": 0,
+     "open": 54,
+     "open_value": 60310,
+     "avg_days_to_recover": 5.0,
+     "chases": 182,
+     "decisions": 243,
+     "agree": 70,
+     "blocked": 48,
+     "critical": 30
+    }
+   },
+   "series": [
+    {
+     "day": 1,
+     "open_value": 7140
+    },
+    {
+     "day": 2,
+     "open_value": 15910
+    },
+    {
+     "day": 3,
+     "open_value": 18510
+    },
+    {
+     "day": 4,
+     "open_value": 21440
+    },
+    {
+     "day": 5,
+     "open_value": 44420
+    },
+    {
+     "day": 6,
+     "open_value": 56210
+    },
+    {
+     "day": 7,
+     "open_value": 62110
+    },
+    {
+     "day": 8,
+     "open_value": 55490
+    },
+    {
+     "day": 9,
+     "open_value": 51280
+    },
+    {
+     "day": 10,
+     "open_value": 50090
+    },
+    {
+     "day": 11,
+     "open_value": 54200
+    },
+    {
+     "day": 12,
+     "open_value": 63630
+    },
+    {
+     "day": 13,
+     "open_value": 67240
+    },
+    {
+     "day": 14,
+     "open_value": 71370
+    },
+    {
+     "day": 15,
+     "open_value": 68110
+    },
+    {
+     "day": 16,
+     "open_value": 43060
+    },
+    {
+     "day": 17,
+     "open_value": 64720
+    },
+    {
+     "day": 18,
+     "open_value": 70480
+    },
+    {
+     "day": 19,
+     "open_value": 78740
+    },
+    {
+     "day": 20,
+     "open_value": 98580
+    },
+    {
+     "day": 21,
+     "open_value": 89640
+    },
+    {
+     "day": 22,
+     "open_value": 76640
+    },
+    {
+     "day": 23,
+     "open_value": 56700
+    },
+    {
+     "day": 24,
+     "open_value": 53400
+    },
+    {
+     "day": 25,
+     "open_value": 56550
+    },
+    {
+     "day": 26,
+     "open_value": 65990
+    },
+    {
+     "day": 27,
+     "open_value": 80730
+    },
+    {
+     "day": 28,
+     "open_value": 60310
+    }
+   ]
+  },
+  "daily_rules": {
+   "summary": {
+    "Site 1": {
+     "cases": 47,
+     "recovered": 24,
+     "recovered_value": 43340,
+     "lost_flagged": 4,
+     "wrong_charges": 8,
+     "closed_wrongly": 0,
+     "open": 11,
+     "open_value": 8400,
+     "avg_days_to_recover": 1.8,
+     "chases": 100,
+     "decisions": 121,
+     "agree": 34,
+     "blocked": 21,
+     "critical": 8
+    },
+    "Site 2": {
+     "cases": 56,
+     "recovered": 27,
+     "recovered_value": 54900,
+     "lost_flagged": 4,
+     "wrong_charges": 12,
+     "closed_wrongly": 0,
+     "open": 13,
+     "open_value": 20130,
+     "avg_days_to_recover": 1.7,
+     "chases": 114,
+     "decisions": 152,
+     "agree": 32,
+     "blocked": 40,
+     "critical": 12
+    },
+    "Site 3": {
+     "cases": 61,
+     "recovered": 36,
+     "recovered_value": 49480,
+     "lost_flagged": 7,
+     "wrong_charges": 8,
+     "closed_wrongly": 0,
+     "open": 10,
+     "open_value": 6800,
+     "avg_days_to_recover": 1.6,
+     "chases": 106,
+     "decisions": 148,
+     "agree": 41,
+     "blocked": 45,
+     "critical": 8
+    },
+    "All": {
+     "cases": 164,
+     "recovered": 87,
+     "recovered_value": 147720,
+     "lost_flagged": 15,
+     "wrong_charges": 28,
+     "closed_wrongly": 0,
+     "open": 34,
+     "open_value": 35330,
+     "avg_days_to_recover": 1.7,
+     "chases": 320,
+     "decisions": 421,
+     "agree": 107,
+     "blocked": 106,
+     "critical": 28
+    }
+   },
+   "series": [
+    {
+     "day": 1,
+     "open_value": 7140
+    },
+    {
+     "day": 2,
+     "open_value": 11480
+    },
+    {
+     "day": 3,
+     "open_value": 13020
+    },
+    {
+     "day": 4,
+     "open_value": 9900
+    },
+    {
+     "day": 5,
+     "open_value": 29790
+    },
+    {
+     "day": 6,
+     "open_value": 35930
+    },
+    {
+     "day": 7,
+     "open_value": 37120
+    },
+    {
+     "day": 8,
+     "open_value": 29070
+    },
+    {
+     "day": 9,
+     "open_value": 37410
+    },
+    {
+     "day": 10,
+     "open_value": 49190
+    },
+    {
+     "day": 11,
+     "open_value": 35800
+    },
+    {
+     "day": 12,
+     "open_value": 38570
+    },
+    {
+     "day": 13,
+     "open_value": 40900
+    },
+    {
+     "day": 14,
+     "open_value": 41740
+    },
+    {
+     "day": 15,
+     "open_value": 32330
+    },
+    {
+     "day": 16,
+     "open_value": 27070
+    },
+    {
+     "day": 17,
+     "open_value": 45880
+    },
+    {
+     "day": 18,
+     "open_value": 49100
+    },
+    {
+     "day": 19,
+     "open_value": 45510
+    },
+    {
+     "day": 20,
+     "open_value": 49400
+    },
+    {
+     "day": 21,
+     "open_value": 53860
+    },
+    {
+     "day": 22,
+     "open_value": 49690
+    },
+    {
+     "day": 23,
+     "open_value": 39780
+    },
+    {
+     "day": 24,
+     "open_value": 42170
+    },
+    {
+     "day": 25,
+     "open_value": 40190
+    },
+    {
+     "day": 26,
+     "open_value": 44660
+    },
+    {
+     "day": 27,
+     "open_value": 42540
+    },
+    {
+     "day": 28,
+     "open_value": 35330
+    }
+   ]
+  },
+  "scan_rules": {
+   "summary": {
+    "Site 1": {
+     "cases": 47,
+     "recovered": 30,
+     "recovered_value": 56940,
+     "lost_flagged": 4,
+     "wrong_charges": 3,
+     "closed_wrongly": 0,
+     "open": 10,
+     "open_value": 4240,
+     "avg_days_to_recover": 1.5,
+     "chases": 53,
+     "decisions": 96,
+     "agree": 73,
+     "blocked": 0,
+     "critical": 3
+    },
+    "Site 2": {
+     "cases": 56,
+     "recovered": 39,
+     "recovered_value": 68340,
+     "lost_flagged": 4,
+     "wrong_charges": 5,
+     "closed_wrongly": 0,
+     "open": 8,
+     "open_value": 11020,
+     "avg_days_to_recover": 1.2,
+     "chases": 57,
+     "decisions": 107,
+     "agree": 74,
+     "blocked": 0,
+     "critical": 5
+    },
+    "Site 3": {
+     "cases": 61,
+     "recovered": 44,
+     "recovered_value": 55040,
+     "lost_flagged": 7,
+     "wrong_charges": 2,
+     "closed_wrongly": 0,
+     "open": 8,
+     "open_value": 5760,
+     "avg_days_to_recover": 1.5,
+     "chases": 66,
+     "decisions": 114,
+     "agree": 90,
+     "blocked": 0,
+     "critical": 2
+    },
+    "All": {
+     "cases": 164,
+     "recovered": 113,
+     "recovered_value": 180320,
+     "lost_flagged": 15,
+     "wrong_charges": 10,
+     "closed_wrongly": 0,
+     "open": 26,
+     "open_value": 21020,
+     "avg_days_to_recover": 1.4,
+     "chases": 176,
+     "decisions": 317,
+     "agree": 237,
+     "blocked": 0,
+     "critical": 10
+    }
+   },
+   "series": [
+    {
+     "day": 1,
+     "open_value": 7140
+    },
+    {
+     "day": 2,
+     "open_value": 11220
+    },
+    {
+     "day": 3,
+     "open_value": 12760
+    },
+    {
+     "day": 4,
+     "open_value": 9120
+    },
+    {
+     "day": 5,
+     "open_value": 28590
+    },
+    {
+     "day": 6,
+     "open_value": 28880
+    },
+    {
+     "day": 7,
+     "open_value": 26830
+    },
+    {
+     "day": 8,
+     "open_value": 18260
+    },
+    {
+     "day": 9,
+     "open_value": 25130
+    },
+    {
+     "day": 10,
+     "open_value": 36910
+    },
+    {
+     "day": 11,
+     "open_value": 28460
+    },
+    {
+     "day": 12,
+     "open_value": 23670
+    },
+    {
+     "day": 13,
+     "open_value": 26570
+    },
+    {
+     "day": 14,
+     "open_value": 25510
+    },
+    {
+     "day": 15,
+     "open_value": 21950
+    },
+    {
+     "day": 16,
+     "open_value": 16690
+    },
+    {
+     "day": 17,
+     "open_value": 35690
+    },
+    {
+     "day": 18,
+     "open_value": 38610
+    },
+    {
+     "day": 19,
+     "open_value": 36690
+    },
+    {
+     "day": 20,
+     "open_value": 30880
+    },
+    {
+     "day": 21,
+     "open_value": 43150
+    },
+    {
+     "day": 22,
+     "open_value": 39930
+    },
+    {
+     "day": 23,
+     "open_value": 23340
+    },
+    {
+     "day": 24,
+     "open_value": 24990
+    },
+    {
+     "day": 25,
+     "open_value": 24030
+    },
+    {
+     "day": 26,
+     "open_value": 27860
+    },
+    {
+     "day": 27,
+     "open_value": 33820
+    },
+    {
+     "day": 28,
+     "open_value": 21020
+    }
+   ]
+  },
+  "claude": {
+   "summary": {
+    "Site 1": {
+     "cases": 47,
+     "recovered": 5,
+     "recovered_value": 14870,
+     "lost_flagged": 0,
+     "wrong_charges": 0,
+     "closed_wrongly": 0,
+     "open": 42,
+     "open_value": 58710,
+     "avg_days_to_recover": 10.8,
+     "chases": 0,
+     "decisions": 246,
+     "agree": 0,
+     "blocked": 0,
+     "critical": 0
+    },
+    "Site 2": {
+     "cases": 56,
+     "recovered": 3,
+     "recovered_value": 11700,
+     "lost_flagged": 0,
+     "wrong_charges": 0,
+     "closed_wrongly": 0,
+     "open": 53,
+     "open_value": 82900,
+     "avg_days_to_recover": 9.0,
+     "chases": 0,
+     "decisions": 284,
+     "agree": 0,
+     "blocked": 0,
+     "critical": 0
+    },
+    "Site 3": {
+     "cases": 61,
+     "recovered": 9,
+     "recovered_value": 11620,
+     "lost_flagged": 0,
+     "wrong_charges": 0,
+     "closed_wrongly": 0,
+     "open": 52,
+     "open_value": 57220,
+     "avg_days_to_recover": 9.3,
+     "chases": 0,
+     "decisions": 314,
+     "agree": 0,
+     "blocked": 0,
+     "critical": 0
+    },
+    "All": {
+     "cases": 164,
+     "recovered": 17,
+     "recovered_value": 38190,
+     "lost_flagged": 0,
+     "wrong_charges": 0,
+     "closed_wrongly": 0,
+     "open": 147,
+     "open_value": 198830,
+     "avg_days_to_recover": 9.7,
+     "chases": 0,
+     "decisions": 844,
+     "agree": 0,
+     "blocked": 0,
+     "critical": 0
+    }
+   },
+   "series": [
+    {
+     "day": 1,
+     "open_value": 7140
+    },
+    {
+     "day": 2,
+     "open_value": 15910
+    },
+    {
+     "day": 3,
+     "open_value": 18510
+    },
+    {
+     "day": 4,
+     "open_value": 21440
+    },
+    {
+     "day": 5,
+     "open_value": 44420
+    },
+    {
+     "day": 6,
+     "open_value": 56210
+    },
+    {
+     "day": 7,
+     "open_value": 62110
+    },
+    {
+     "day": 8,
+     "open_value": 65180
+    },
+    {
+     "day": 9,
+     "open_value": 75870
+    },
+    {
+     "day": 10,
+     "open_value": 83750
+    },
+    {
+     "day": 11,
+     "open_value": 87860
+    },
+    {
+     "day": 12,
+     "open_value": 97290
+    },
+    {
+     "day": 13,
+     "open_value": 100480
+    },
+    {
+     "day": 14,
+     "open_value": 104960
+    },
+    {
+     "day": 15,
+     "open_value": 106480
+    },
+    {
+     "day": 16,
+     "open_value": 110410
+    },
+    {
+     "day": 17,
+     "open_value": 133260
+    },
+    {
+     "day": 18,
+     "open_value": 139020
+    },
+    {
+     "day": 19,
+     "open_value": 136580
+    },
+    {
+     "day": 20,
+     "open_value": 156420
+    },
+    {
+     "day": 21,
+     "open_value": 171370
+    },
+    {
+     "day": 22,
+     "open_value": 177150
+    },
+    {
+     "day": 23,
+     "open_value": 178840
+    },
+    {
+     "day": 24,
+     "open_value": 175800
+    },
+    {
+     "day": 25,
+     "open_value": 177200
+    },
+    {
+     "day": 26,
+     "open_value": 186380
+    },
+    {
+     "day": 27,
+     "open_value": 201120
+    },
+    {
+     "day": 28,
+     "open_value": 198830
+    }
+   ],
+   "missing_answers": 844,
+   "examples": [
+    {
+     "case_id": "C-001",
+     "site": "Site 1",
+     "item": "Welding lead and stinger set",
+     "day": 1,
+     "action": "wait",
+     "label": "remind_worker",
+     "reason": "no recorded answer",
+     "message": null,
+     "blocked": null,
+     "messages_seen": [],
+     "scans_seen": []
+    }
+   ]
+  }
+ },
+ "cost": {
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "usd_total": 0.0,
+  "usd_per_call": null,
+  "median_seconds": null
+ }
+}

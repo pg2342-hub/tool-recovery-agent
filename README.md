@@ -1,0 +1,43 @@
+# tool-recovery-agent
+
+[![tests](https://github.com/pg2342-hub/tool-recovery-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/pg2342-hub/tool-recovery-agent/actions/workflows/ci.yml)
+
+Demo page: https://pranavgudise.dev/tool-recovery-agent/
+
+On a large construction project, tools leave the crib every shift and some do not come back on time. Today most cribs run an aging list: remind, escalate, and after enough days write the tool off and bill it. That list cannot read the foreman's reply that the crew took the tool to another site, or still needs it for the hydrotest, so it keeps chasing and ends in charge-backs for tools that were never lost.
+
+This build is an agent for that job, plus the dashboard a pilot would be run from:
+
+1. **Agent.** For each overdue checkout, Claude reads what the crib attendant sees (the tool, its value, whether it is a safety item, who has it, scans, transfer requests, messages from the worker or foreman, and what has been done so far) and picks one step: remind the worker, ask the foreman, reconcile a transfer, close as returned, extend the due day, flag as lost, or wait. For chases it drafts the message.
+2. **Guardrails.** Hard rules run after the agent: never chase a tool that a crib gate read shows is back, never flag a loss before the foreman has looked, never message a worker who has left the site. A loss is only ever a proposal for the attendant to approve.
+3. **Simulated month.** Three job sites, 28 days, 164 overdue tools. Each tool has a hidden truth (still with the worker, returned but not checked in, moved to another site, still in use, worker rotated off, lost). Four setups run on the same tools: a weekly overdue report, daily aging rules, rules on scans (every rule that can be read from structured fields), and the Claude agent.
+4. **Gate.** 40 fixed cases (30 from the simulation, 10 written by hand with wording the simulation never uses). The agent must get 36 of 40 right on each of 3 runs with zero critical errors (a charge-back for a tool that is not lost, or a case closed while the tool is still missing).
+
+## Run it
+
+Python 3.10+, standard library only (the `anthropic` package is needed only to refresh the Claude runs).
+
+```
+python3 -m eval.run_eval        # gate + simulated month for every setup, writes eval/results/results.json
+python3 -m unittest             # tests
+python3 scripts/build_demo.py   # rebuild docs/index.html
+```
+
+Claude's answers are recorded in `data/claude/` (model `claude-opus-5-5`, structured JSON output, effort low). The `claude runs` GitHub Action refreshes them with `python3 -m eval.run_eval --live`.
+
+## Layout
+
+```
+recovery/world.py      sites, tool catalog, overdue checkouts and their hidden truths
+recovery/sim.py        the month: reviews, what each step leads to, per-site results
+recovery/policy.py     the labelled next step, the aging-rule baseline, guardrails, critical errors
+recovery/baselines.py  aging rules, rules on scans, reference
+recovery/agent.py      the Claude agent (prompt, schema, recorded answers, cost)
+eval/build_cases.py    builds the 40-case gate set (eval/cases.json)
+eval/run_eval.py       gate + simulation for every setup
+scripts/build_demo.py  the demo page
+```
+
+## Data
+
+Everything is made up: sites, crews, workers, tools, checkouts, scans and messages. Tool prices are typical list prices for each class of tool, stated as assumptions. What really happened to each tool is drawn by the generator and never shown to any setup. Nothing here comes from any company's systems.
