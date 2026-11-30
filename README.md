@@ -22,7 +22,7 @@ This build is an agent for that job, plus the dashboard a pilot would be run fro
 | Rules on scans | 29/40, 1 critical | $180,320 | 10 | $21,020 |
 | Claude agent | 40, 40, 40 of 40, 0 critical | $201,430 | 0 | $17,280 |
 
-The first Claude run scored 36, 35 and 36. Every miss came from two follow-up rules the prompt left unstated (a safety item already with the foreman still gets one worker reminder; the foreman is asked once, then the agent waits). Both rules were written into the prompt and the gate was rerun. Because the fix was found on the gate set, a pilot should add fresh cases from the site's own records before trusting the 40 of 40. The month cost $2.19 in API calls (266 calls, about $0.008 each).
+The first Claude run scored 36, 35 and 36. Every miss came from two follow-up rules the prompt left unstated (a safety item already with the foreman still gets one worker reminder; the foreman is asked once, then the agent waits). Both rules were written into the prompt and the gate was rerun. Because the fix was found on the gate set, a pilot should add fresh cases from the site's own records before trusting the 40 of 40. The three gate runs and the simulated month cost $2.23 in API calls (266 calls, under a cent each).
 
 ## Run it
 
