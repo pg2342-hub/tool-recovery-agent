@@ -15,14 +15,16 @@ This build is an agent for that job, plus the dashboard a pilot would be run fro
 
 ## Results
 
-| Setup | Gate (3 runs) | Recovered in the month | Wrong charge-backs | Still open at day 28 |
+| Setup | Gate (3 runs) | Returned or accounted for | Wrong charge-backs | Still open at day 28 |
 |---|---|---|---|---|
 | Weekly overdue report | n/a | $124,640 | 26 | $60,310 |
 | Daily aging rules | 8/40 | $147,720 | 28 | $35,330 |
 | Rules on scans | 29/40, 1 critical | $180,320 | 10 | $21,020 |
 | Claude agent | 40, 40, 40 of 40, 0 critical | $201,430 | 0 | $17,280 |
 
-The first Claude run scored 36, 35 and 36. Every miss came from two follow-up rules the prompt left unstated (a safety item already with the foreman still gets one worker reminder; the foreman is asked once, then the agent waits). Both rules were written into the prompt and the gate was rerun. Because the fix was found on the gate set, a pilot should add fresh cases from the site's own records before trusting the 40 of 40. The three gate runs and the simulated month cost $2.23 in API calls (266 calls, under a cent each).
+The first Claude run scored 36, 35 and 36, so it failed the gate on run 2. Every miss came from two follow-up rules the prompt left unstated (a safety item already with the foreman still gets one worker reminder; the foreman is asked once, then the agent waits). Both rules were written into the prompt and the gate was rerun. Because the fix was found on the gate set, a pilot should add fresh cases from the site's own records before trusting the 40 of 40. The simulated month's replies come from a small set of templates, so its near-perfect agreement is a ceiling, not an estimate.
+
+"Returned or accounted for" counts tools physically returned, transfers reconciled to another site, and due dates extended at the foreman's request (still out, but no longer overdue). Rules on scans get back about the same value physically; the agent's edge is the transfers and extensions it reads from messages and the wrong charge-backs it avoids. The three gate runs and the simulated month cost $2.23 in API calls (266 calls, under a cent each).
 
 ## Run it
 

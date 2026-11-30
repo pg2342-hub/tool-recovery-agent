@@ -91,10 +91,10 @@ def board(sims: dict) -> str:
             body.append(f'<p class="pend">Claude answers not recorded yet for {missing} reviews; '
                         'run the <span class="n">claude runs</span> Action to fill them.</p>')
         body.append('<div class="sum">' + "".join([
-            stat("Recovered", usd(a["recovered_value"]), f'{a["recovered"]} of {a["cases"]} tools'),
+            stat("Returned or accounted for", usd(a["recovered_value"]), f'{a["recovered"]} of {a["cases"]} tools, incl. transfers and extensions'),
             stat("Still open on day 28", usd(a["open_value"]), f'{a["open"]} tools'),
             stat("Wrong charge-backs", str(a["wrong_charges"]), "tools flagged lost that were not"),
-            stat("Days to recover", str(a["avg_days_to_recover"] if a["avg_days_to_recover"] is not None else "n/a"), "average, recovered tools"),
+            stat("Days to resolve", str(a["avg_days_to_recover"] if a["avg_days_to_recover"] is not None else "n/a"), "average, resolved tools"),
             stat("Chases sent", str(a["chases"]), "reminders and foreman asks"),
         ]) + "</div>")
         body.append('<div class="tiles">')
@@ -103,7 +103,7 @@ def board(sims: dict) -> str:
             body.append(
                 f'<div class="tile"><h3>{site}</h3><dl>'
                 f'<dt>Overdue tools</dt><dd>{t["cases"]}</dd>'
-                f'<dt>Recovered</dt><dd>{usd(t["recovered_value"])}</dd>'
+                f'<dt>Returned or accounted for</dt><dd>{usd(t["recovered_value"])}</dd>'
                 f'<dt>Open, day 28</dt><dd>{usd(t["open_value"])}</dd>'
                 f'<dt>Wrong charge-backs</dt><dd>{t["wrong_charges"]}</dd>'
                 f'<dt>Agreed with the label</dt><dd>{t["agree"]} of {t["decisions"]}</dd>'
@@ -139,8 +139,8 @@ def verdict(res: dict) -> str:
                     f'<div class="vscore"><b>{r["passed"]}</b><span>of {r["total"]} right<br>'
                     f'{r["critical"]} critical</span></div>{badge}</div>')
     return (f'<section class="verdict" id="eval" aria-labelledby="verdict-h"><div class="vhead">'
-            f'<h2 id="verdict-h">Same {g["of"]} cases, same gate</h2><p>Gate: <b>{g["min_pass"]} of {g["of"]} '
-            f'right on all {g["runs"]} runs, zero critical errors</b></p></div>{"".join(rows)}'
+            f'<h2 id="verdict-h">Same {g["of"]} cases, same gate</h2><p>Pass mark: <b>at least {g["min_pass"]} of {g["of"]} '
+            f'on each of {g["runs"]} runs, zero critical errors</b></p></div>{"".join(rows)}'
             '<div class="legend"><span><i class="pass"></i>Right step</span><span><i class="fail"></i>Wrong step'
             '</span><span><i class="crit"></i>Critical: a charge-back for a tool that is not lost, or a case '
             'closed while the tool is missing</span></div></section>')
@@ -208,13 +208,13 @@ def build() -> str:
     claude_sum = sims["claude"]["summary"]["All"]
     recorded = not sims["claude"].get("missing_answers")
     if recorded:
-        desc = (f"Over a simulated month at three job sites, the Claude agent recovered "
+        desc = (f"Over a simulated month at three job sites, the Claude agent returned or accounted for "
                 f"{usd(claude_sum['recovered_value'])} of overdue tools with {claude_sum['wrong_charges']} wrong charge-backs.")
     else:
         desc = "An agent that recovers overdue tools across job sites: chases, reconciles transfers, flags losses for approval."
     seg = "".join(f'<button type="button" role="radio" aria-checked="{"true" if k == "claude" else "false"}" '
                   f'data-s="{k}">{E(n)}</button>' for k, n, _ in SETUPS if k in sims)
-    cost_line = (f'{cost["calls"]} recorded Claude calls, {usd(cost["usd_total"]) if cost["usd_total"] >= 1 else "$" + format(cost["usd_total"], ".2f")} in all '
+    cost_line = (f'{cost["calls"]} recorded Claude calls, {"$" + format(cost["usd_total"], ".2f")} in all '
                  f'(about ${cost["usd_per_call"]:.3f} and {cost["median_seconds"]} s per case review).'
                  if cost["calls"] else "No Claude calls recorded yet.")
     n = sims["claude"]["summary"]["All"]["cases"]
@@ -224,6 +224,7 @@ def build() -> str:
 {CSS}
 .result{{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:20px 24px 24px}}
 .result .seg{{margin:0 0 14px}}
+@media (max-width:560px){{.result .seg{{border-radius:14px;display:grid;grid-template-columns:1fr 1fr;gap:4px}}.result .seg button{{text-align:center}}}}
 .rhead{{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin:0 0 14px}}
 .rhead h2{{all:unset;font:400 22px/1.2 var(--serif)}}
 .rhead p{{margin:0;color:var(--ink-2);font-size:15px}}
@@ -271,7 +272,7 @@ def build() -> str:
 <h2 id="evalh">The gate</h2>
 <p class="point">Before a pilot, the agent has to pick the right step on 40 fixed cases: 30 taken from the simulation and 10 written by hand with wording the simulation never uses. Select a square to read the case.</p>
 {verdict(res)}
-<p class="point">The first Claude run scored 36, 35 and 36. Every miss came from two follow-up rules the prompt left unstated: a safety item already with the foreman still gets one worker reminder, and the foreman is asked once before the agent waits. Both rules went into the prompt and the gate was rerun. Since that fix was found on these cases, a pilot adds fresh cases from the site's own records first.</p>
+<p class="point">The first Claude run scored 36, 35 and 36, so it failed the gate on run 2. Every miss came from two follow-up rules the prompt left unstated: a safety item already with the foreman still gets one worker reminder, and the foreman is asked once before the agent waits. Both rules went into the prompt and the gate was rerun. Since that fix was found on these cases, a pilot adds fresh cases from the site's own records first. The simulated month's replies come from a small set of templates, so its near-perfect agreement is a ceiling, not an estimate; the 10 hand-written cases and the site's own records are the real test.</p>
 <h2 id="sent">What the agent decided and wrote</h2>
 <p class="point">One example of each step from the simulated month, with Claude's reason and the message it drafted.</p>
 {examples(res)}
