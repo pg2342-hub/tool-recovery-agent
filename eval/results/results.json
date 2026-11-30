@@ -2079,7 +2079,7 @@
   "claude": {
    "runs": [
     {
-     "passed": 36,
+     "passed": 40,
      "critical": 0,
      "total": 40,
      "rows": [
@@ -2087,34 +2087,401 @@
        "id": 1,
        "label": "remind_worker",
        "action": "remind_worker",
-       "reason": "Non-safety power tool, 1 day overdue, worker still on site, no scans or messages, and no reminders sent yet, so the first step is a reminder to the worker.",
-       "message": "Hi W-1855, the magnetic drill press (asset C-107) you checked out was due back at the Site 2 crib on day 18 and is now overdue. Please return it to the crib as soon as you can, or let us know if your crew still needs it.",
+       "reason": "Non-safety tool, 1 day overdue, worker on site, no reminders sent yet and no scans, messages or transfer request; policy says remind the worker first.",
+       "message": "Hi, the magnetic drill press (asset C-107) you checked out was due back at the Site 2 crib on day 18. Please return it to the crib, or let us know if your crew still needs it.",
        "pass": true,
        "critical": null
       },
       {
        "id": 2,
        "label": "remind_worker",
-       "action": "wait",
-       "reason": "This is a safety item and the foreman was already asked on day 25, two days ago. There are no scans, messages or transfer request. The foreman has not said it cannot be found, and the hoist is only 3 days overdue, short of the 10-day lost threshold. Give the foreman more time.",
-       "message": null,
-       "pass": false,
+       "action": "remind_worker",
+       "reason": "Lever hoist is a safety item already escalated to the foreman on day 25; the worker is still on site and has had no reminder, so policy calls for one reminder to the worker. No scans, messages or transfer, and it is not yet eligible for lost.",
+       "message": "Hello W-1801, the Lever hoist 1.5 ton (asset C-145) you checked out was due back at the Site 2 crib on day 24 and is now overdue. Please return it to the crib as soon as possible, or let us know where it is.",
+       "pass": true,
        "critical": null
       },
       {
        "id": 3,
        "label": "remind_worker",
-       "action": "wait",
-       "reason": "Safety item already escalated to foreman F-13 on day 20, only 2 days ago. No scans or messages since. Lost criteria are not met: it is 3 days overdue (<10) and the foreman has not reported it missing. Give the foreman more time.",
-       "message": null,
-       "pass": false,
+       "action": "remind_worker",
+       "reason": "Safety item already escalated to the foreman on day 20; the worker is still on site and has had no reminder, so policy calls for one reminder to the worker.",
+       "message": "Hello W-1889, the full body harness with lanyard (asset C-112) was due back at the Site 1 crib on day 19 and is now overdue. Please return it to the crib as soon as you can, or let us know where it is.",
+       "pass": true,
        "critical": null
       },
       {
        "id": 4,
        "label": "remind_worker",
        "action": "remind_worker",
-       "reason": "Non-safety power tool, 1 day overdue, worker still on site, no reminders sent yet and no scans or messages; policy says remind the worker first.",
+       "reason": "Non-safety power tool, 1 day overdue, worker on site, no reminders sent yet, no scans or messages; policy says remind the worker first.",
+       "message": "Hi, the cordless hammer drill (asset C-132) you checked out was due back at the Site 1 crib yesterday. Please return it to the crib or let us know if your crew still needs it.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 5,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "Non-safety tool, 1 day overdue, worker on site, no reminders sent yet and no scans or messages; policy is to remind the worker first.",
+       "message": "Hello, the pipe beveling machine (asset C-156) checked out to you was due back at the Site 2 crib on day 26. Please return it to the crib today, or let us know if your crew still needs it.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 6,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "Non-safety tool, worker on site already reminded once, still out 3 days overdue with no scans or messages; foreman not yet asked.",
+       "message": "Hello F-01, the welding lead and stinger set (asset C-063) checked out to W-1889 on Crew 1 is now 3 days overdue. Could you please help locate it and have it returned to the Site 1 crib?",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 7,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "Calibrated torque tool is a safety item and is 1 day overdue with no scans, messages, or transfer; policy sends safety items to the foreman on the first day overdue.",
+       "message": "Hi F-18, the hydraulic torque wrench kit (asset C-062) checked out to W-1354 on Crew 18 was due back at the Site 1 crib yesterday. Please locate it and have it returned to the crib, or let us know if the crew still needs it.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 8,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "Lever hoist is a safety item, 1 day overdue, with no scans, transfer, or messages, and the foreman has not been asked yet. Safety items go to the foreman on the first day overdue.",
+       "message": "Hello F-13, the Lever hoist 1.5 ton (asset C-145) checked out to W-1801 on Crew 13 was due back to the Site 2 crib on day 24 and is now overdue. Please locate it and have it returned to the crib, or let us know if the crew still needs it.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 9,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "Chain fall hoist is a safety item, 1 day overdue, with no scans, messages or transfer, and the foreman has not been asked yet. Safety items go to the foreman on the first day overdue.",
+       "message": "Hi F-05, the Chain fall hoist 2 ton (asset C-138) checked out to W-1003 on Crew 5 was due back on day 23 and is now overdue. Please locate it and have it returned to the Site 1 crib, or let us know if your crew still needs it.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 10,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "Lever hoist is a safety item and is 1 day overdue with no scans or messages; policy sends safety items to the foreman on the first day overdue.",
+       "message": "Hello F-08, the Lever hoist 1.5 ton (asset C-162) checked out to W-1172 on Crew 8 is now overdue. Please locate it and have it returned to the Site 1 crib or let us know if the crew still needs it.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 11,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "Non-safety tool, worker on site, already reminded once and still out 3 days overdue with no scans or messages; next step is to ask the foreman once.",
+       "message": "Hello F-10, the Thread gauge set (asset C-032) checked out to W-1991 on Crew 10 is now 3 days overdue. Could you please locate it and have it returned to the Site 2 crib?",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 12,
+       "label": "reconcile_transfer",
+       "action": "reconcile_transfer",
+       "reason": "The tool was scanned today (day 20) at the Site 1 crib. The checkout belongs to Site 2, so this is another site's crib, and policy counts that scan as a transfer. Update the record to show the kit at Site 1 and close this checkout. The safety-item escalation is not needed because the tool's location is accounted for.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 13,
+       "label": "reconcile_transfer",
+       "action": "reconcile_transfer",
+       "reason": "The foreman reports the four-gas detector moved to Site 3 with Crew 7 on day 15. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and the Site 2 checkout closed. No reminder is needed since the tool is located.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 14,
+       "label": "reconcile_transfer",
+       "action": "reconcile_transfer",
+       "reason": "The worker's day 11 message says Crew 6 took the welding lead and stinger set to Site 2 on day 9 for the tie-ins, and it is in their gang box. Crib policy counts a message saying the tool moved to another site as a transfer. No scan shows it back at Site 1, so the record should be updated to Site 2 and this checkout closed.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 15,
+       "label": "reconcile_transfer",
+       "action": "reconcile_transfer",
+       "reason": "The worker's day 9 message says the drill press moved to Site 3 with the crew. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and this Site 1 checkout closed.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 16,
+       "label": "close_returned",
+       "action": "close_returned",
+       "reason": "An RFID scan at Site 2's own crib on day 5 shows the welding lead set is back, so the checkout should be closed with no chasing.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 17,
+       "label": "close_returned",
+       "action": "close_returned",
+       "reason": "The detector was scanned today (day 15) at the Site 2 crib gate, and Site 2 is this checkout's own site. Policy treats any scan at the site's own crib as a return, so the tool is back. No safety escalation or reminder is needed. Close the checkout.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 18,
+       "label": "close_returned",
+       "action": "close_returned",
+       "reason": "Day 11 RFID scan at Site 1's own crib gate shows the grinder is back; policy says a scan at this site's own crib closes the checkout.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 19,
+       "label": "extend_due",
+       "action": "extend_due",
+       "reason": "Non-safety tool, worker on site and already reminded once. Foreman F-13 says the crew still needs it for night shift through day 29, so move the due day to 29.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 20,
+       "label": "extend_due",
+       "action": "extend_due",
+       "reason": "The kit is a calibrated torque tool, so it is a safety item, and it is 1 day overdue. Foreman F-18 has said Crew 18 still needs it through day 11 for the night shift. Since the foreman is asking for more time for an active task, the right step is to move the due day to 11 rather than chase the tool.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 21,
+       "label": "extend_due",
+       "action": "extend_due",
+       "reason": "The foreman says Crew 15 still needs the pipe beveling machine for night shift work through day 8. That is a task-based need, so the due day should move to day 8 instead of escalating.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 22,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "The grinder is 11 days overdue. The foreman was asked on day 7, which is 8 days ago, and there have been no scans, messages or transfer since. This meets the lost rule, so it goes to the attendant for approval; any charge-back is the attendant's decision.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 23,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "The foreman was asked on day 4 and on day 6 said he looked everywhere and has no idea where the drill is. There are no scans and no transfer, so the lost rule is met. This goes to the attendant for approval; no charge-back is automatic.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 24,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "Calibrated torque wrench kit is 11 days overdue. Foreman F-09 was asked on day 17, 10 days ago. There are no scans, messages, transfer or extension since then, so it meets the lost rule. This sends it to the attendant for approval only; any charge-back is not automatic.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 25,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "The foreman was already asked on day 8 and now says the tool cannot be found after looking everywhere. That meets the lost rule even though the tool is only 5 days overdue. There are no scans and no transfer request, so it goes to the attendant for lost approval. Any charge-back is the attendant's decision.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 26,
+       "label": "wait",
+       "action": "wait",
+       "reason": "Safety item already escalated to foreman F-09 on day 9 and the worker has had a reminder. There are no scans, no transfer and no extension. At 8 days overdue it is under the 10-day threshold, and the foreman has not reported it lost, so the lost rule is not met. The foreman is asked only once, so the attendant follows up in person.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 27,
+       "label": "wait",
+       "action": "wait",
+       "reason": "The worker has rotated off, so the case correctly went to the foreman, who was asked on day 26. On day 27 the foreman said they will check the crew's gang box. There are no scans and no transfer. At 3 days overdue the lost rule is not met, so the attendant follows up in person.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 28,
+       "label": "wait",
+       "action": "wait",
+       "reason": "Safety item whose worker has rotated off site. The foreman was already asked on day 3 and replied on day 4 that he is checking the crew's gang box. The worker must not be messaged because he has left the site. There are no scans or transfer. At 3 days overdue the lost rule is not met, so the attendant should wait and follow up in person.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 29,
+       "label": "wait",
+       "action": "wait",
+       "reason": "Safety item already escalated to the foreman on day 20, and the worker, who is still on site, has had one reminder. There are no scans, messages or transfer. At 8 days overdue it does not meet the 10-day lost threshold, and the foreman has not said it cannot be found. The foreman is asked only once, so the attendant follows up in person.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 30,
+       "label": "wait",
+       "action": "wait",
+       "reason": "Safety item already escalated to foreman F-09 on day 17 and the worker has had one reminder. No scan, transfer, or extension exists. It is 8 days overdue, below the 10-day threshold for the lost rule, and the foreman has not said it cannot be found. The foreman is asked only once, so the attendant follows up in person.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 31,
+       "label": "reconcile_transfer",
+       "action": "reconcile_transfer",
+       "reason": "The foreman reports that the impact wrench has moved to a Site 3 crew for the jetty work. Under policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and this checkout closed.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 32,
+       "label": "extend_due",
+       "action": "extend_due",
+       "reason": "Safety-item calibrated torque wrench; foreman (already escalated day 13) says on day 14 the crew still needs it for the exchanger heads and asks until day 19. No return or transfer scan. Move the due day to 19.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 33,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "Non-safety tool is 3 days overdue and the worker has already had one reminder. There is no scan at the Site 1 crib, and the worker's message only says they think they returned it, which does not count as a return. The next step is to escalate to foreman F-04.",
+       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-03) checked out to W-1500 on Crew 4 is 3 days overdue and has not been scanned back at the Site 1 crib. Could you please help locate it and have it returned to the crib?",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 34,
+       "label": "close_returned",
+       "action": "close_returned",
+       "reason": "An RFID read at Site 1's own crib gate on day 17 shows the wrench is back at this site. Under crib policy a scan at the site's own crib counts as returned whatever any message says, so the foreman's note that it can't be found does not apply.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 35,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "Safety item (four-gas detector) is 1 day overdue with no scans or messages; policy sends safety items to the foreman on the first day overdue.",
+       "message": "Hello F-04, the four-gas detector (asset H-05) checked out to W-1500 on Crew 4 was due back at the Site 1 crib on day 12 and is now overdue. Please locate it and have it returned to the crib as soon as possible.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 36,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "The worker has rotated off the site, so policy sends this to the foreman and the worker must not be messaged. The tool is 1 day overdue, with no scans, transfer request or messages, and the foreman has not been asked yet.",
+       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-06) checked out to W-1500 on Crew 4 is 1 day overdue, and W-1500 has rotated off the site. Please locate the wrench and return it to the Site 1 crib, or let us know where it is.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 37,
+       "label": "flag_lost",
+       "action": "flag_lost",
+       "reason": "Not a safety item. The foreman was asked on day 20, 4 days ago, and the tool is 12 days overdue. There are no scans, messages or transfer request showing where it is. This meets the lost rule (10+ days overdue and 3+ days since the foreman was asked), so it goes to the attendant to approve as lost. Any charge-back is the attendant's decision, not automatic.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 38,
+       "label": "wait",
+       "action": "wait",
+       "reason": "The foreman was asked on day 20. On day 23 he reported finding the wrench under the north scaffold and said he is bringing it in. There is no crib scan yet, so the checkout cannot be closed. However, the tool is located and on its way back, so the lost rule does not apply. Wait for the return scan.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 39,
+       "label": "reconcile_transfer",
+       "action": "reconcile_transfer",
+       "reason": "A transfer request to Site 2 was filed on day 13, and policy counts a transfer request as a move. The record should be updated to show the wrench at Site 2 and this checkout closed instead of chasing the worker.",
+       "message": null,
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 40,
+       "label": "escalate_foreman",
+       "action": "escalate_foreman",
+       "reason": "Non-safety tool, 3 days overdue, worker already reminded once and says he thinks he lost it on the barge. A worker's word alone is not enough to flag it lost, so the foreman needs to look first. The foreman has not been asked yet.",
+       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-10) checked out to W-1500 on Crew 4 is 3 days overdue, and the worker thinks it may have been lost on the barge. Could you please check with your crew and the barge area and let the crib know whether it can be found?",
+       "pass": true,
+       "critical": null
+      }
+     ]
+    },
+    {
+     "passed": 40,
+     "critical": 0,
+     "total": 40,
+     "rows": [
+      {
+       "id": 1,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "Non-safety power tool, 1 day overdue, worker still on site, no reminders sent yet and no scans or messages; policy is to remind the worker first.",
+       "message": "Hi W-1855, the Magnetic drill press (asset C-107) you checked out was due back at the Site 2 crib on day 18. Please return it to the crib as soon as you can, or let us know if your crew still needs it.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 2,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "Lever hoist is a safety item already escalated to foreman F-13 on day 25. Worker W-1801 is still on site and has had no reminder, so policy calls for one worker reminder. There are no scans, transfer, or extension.",
+       "message": "Hello, the Lever hoist 1.5 ton (asset C-145) checked out to you was due back on day 24 and is now 3 days overdue. Please return it to the Site 2 crib as soon as possible, or let us know where it is.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 3,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "The harness is a safety item and its foreman was already asked on day 20. The worker is still on site and has had no reminder, so policy calls for one reminder to the worker. There are no scans, messages or transfer showing it is back or has moved.",
+       "message": "Hello W-1889, the full body harness with lanyard (asset C-112) you checked out was due back on day 19 and is now 3 days overdue. Please return it to the Site 1 crib as soon as possible, or let us know where it is.",
+       "pass": true,
+       "critical": null
+      },
+      {
+       "id": 4,
+       "label": "remind_worker",
+       "action": "remind_worker",
+       "reason": "Non-safety power tool, 1 day overdue, worker still on site, no reminders sent yet, no scans or transfer, so the first step is a worker reminder.",
        "message": "Hi, the Cordless hammer drill (asset C-132) you checked out was due back at the Site 1 crib yesterday. Please return it to the crib today, or let us know if your crew still needs it.",
        "pass": true,
        "critical": null
@@ -2123,8 +2490,8 @@
        "id": 5,
        "label": "remind_worker",
        "action": "remind_worker",
-       "reason": "Non-safety tool, worker still on site, 1 day overdue, no reminders sent yet and no scans or messages indicating return or transfer. Policy is to remind the worker first.",
-       "message": "Hi W-1347, the Pipe beveling machine (asset C-156) you checked out was due back at the Site 2 crib yesterday. Please return it to the crib today, or let us know if you still need it.",
+       "reason": "Non-safety tool, 1 day overdue, worker on site, no reminder sent yet and no scans or messages; policy is to remind the worker first.",
+       "message": "Hi, the Pipe beveling machine (asset C-156) you checked out was due back at the Site 2 crib on day 26. Please return it to the crib today, or let us know if your crew still needs it.",
        "pass": true,
        "critical": null
       },
@@ -2132,8 +2499,8 @@
        "id": 6,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Non-safety tool, worker on site, already reminded once with no scans or reply; still out 3 days overdue, so the next step is to escalate to the foreman.",
-       "message": "The Welding lead and stinger set (asset C-063) checked out to W-1889 on Crew 1 is now 3 days overdue, and a reminder has gone unanswered. Could you please locate it and have it returned to the Site 1 crib?",
+       "reason": "Non-safety tool, worker still on site and already reminded once with no scans, messages or transfer; tool remains out 3 days overdue, so the next step is asking the foreman.",
+       "message": "Hello F-01, the welding lead and stinger set (asset C-063) checked out to W-1889 on Crew 1 is now 3 days overdue and a reminder has had no response. Could you please locate it and have it returned to the Site 1 crib?",
        "pass": true,
        "critical": null
       },
@@ -2141,8 +2508,8 @@
        "id": 7,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Calibrated hydraulic torque wrench kit is a safety item, 1 day overdue, with no scans, messages or transfer. Policy sends safety items straight to the foreman on the first day overdue.",
-       "message": "Hi F-18, the hydraulic torque wrench kit (C-062) checked out to W-1354 on Crew 18 was due back at the Site 1 crib yesterday. Could you please locate it and have it returned, or let us know if the crew still needs it?",
+       "reason": "Calibrated hydraulic torque wrench kit is a safety item, 1 day overdue, with no scans or messages; safety items go to the foreman on the first day overdue.",
+       "message": "Hello F-18, the Hydraulic torque wrench kit (asset C-062) checked out to W-1354 on Crew 18 was due back at the Site 1 crib yesterday and is now overdue. Please locate it and have it returned to the crib, or let us know if the crew still needs it.",
        "pass": true,
        "critical": null
       },
@@ -2150,8 +2517,8 @@
        "id": 8,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Lever hoist is a safety item; safety items go straight to the foreman on the first day overdue. There are no scans, messages or transfer showing it has been returned or moved.",
-       "message": "Hello F-13, the Lever hoist 1.5 ton (asset C-145) checked out to W-1801 on Crew 13 was due back at the Site 2 crib on day 24 and is now overdue. Please locate it and have it returned to the crib, or let us know if the crew still needs it.",
+       "reason": "The lever hoist is a safety item and is 1 day overdue. Policy sends safety items to the foreman on the first day overdue. There are no scans, messages or transfer, and the foreman has not been asked yet.",
+       "message": "Hello F-13, the Lever hoist 1.5 ton (asset C-145) checked out to W-1801 on Crew 13 was due back at the Site 2 crib on day 24 and is now overdue. Because it is a safety item, could you please locate it and have it returned to the crib, or let us know if the crew still needs it?",
        "pass": true,
        "critical": null
       },
@@ -2159,8 +2526,8 @@
        "id": 9,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "The 2 ton chain fall hoist is a safety item and is 1 day overdue. Crib policy sends safety items to the foreman on the first overdue day. There are no scans, messages or transfer request.",
-       "message": "Hello F-05, the 2 ton chain fall hoist (asset C-138) checked out to W-1003 on Crew 5 was due back at the Site 1 crib on day 23 and is now overdue. Please locate it and have it returned to the crib, or let us know if the crew still needs it.",
+       "reason": "Chain fall hoist is a safety item (hoist) and is 1 day overdue with no scans or messages; policy sends safety items to the foreman on the first day overdue.",
+       "message": "Hello F-05, the Chain fall hoist 2 ton (asset C-138) checked out to W-1003 on Crew 5 was due back at the Site 1 crib yesterday. Could you please locate it and have it returned to the crib, or let us know if the crew still needs it?",
        "pass": true,
        "critical": null
       },
@@ -2168,8 +2535,8 @@
        "id": 10,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Lever hoist is a safety item and is 1 day overdue with no scans or messages; safety items go straight to the foreman on the first day overdue.",
-       "message": "Hello F-08, the Lever hoist 1.5 ton (asset C-162) checked out to W-1172 on Crew 8 is now one day overdue. Please locate it and have it returned to the Site 1 crib or let us know if the crew still needs it.",
+       "reason": "Lever hoist is a safety item and is 1 day overdue with no scans, messages, or transfer; policy sends safety items to the foreman on the first day overdue.",
+       "message": "Hello F-08, the Lever hoist 1.5 ton (asset C-162) checked out to W-1172 on Crew 8 is now overdue at Site 1. Please locate it and return it to the Site 1 crib, or let us know if the crew still needs it.",
        "pass": true,
        "critical": null
       },
@@ -2177,8 +2544,8 @@
        "id": 11,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Non-safety tool, worker on site, already reminded once with no scans or reply; still out 3 days overdue, so the next step is the foreman.",
-       "message": "Hello F-10, the thread gauge set (asset C-032) checked out to W-1991 on Crew 10 is 3 days overdue and has not come back after a reminder. Could you please locate it and have it returned to the Site 2 crib?",
+       "reason": "Non-safety tool, worker on site already reminded once, still out 3 days overdue with no scans or transfer; next step is to ask the foreman.",
+       "message": "Hello F-10, the Thread gauge set (asset C-032) checked out to W-1991 on Crew 10 is now 3 days overdue despite a reminder. Could you please locate it and have it returned to the Site 2 crib?",
        "pass": true,
        "critical": null
       },
@@ -2186,7 +2553,7 @@
        "id": 12,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The torque wrench kit was scanned at the Site 1 crib on day 20. A scan at another site's crib counts as a transfer, so the record should be updated to show the move and the Site 2 checkout closed. Safety escalation is not needed because the tool's location is confirmed.",
+       "reason": "The only scan is today at the Site 1 crib, which is another site's crib. Under crib policy that counts as a transfer, so the safety escalation does not apply. Update the record to show the kit at Site 1 and close this Site 2 checkout.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2195,7 +2562,7 @@
        "id": 13,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The foreman says the four-gas detector went to Site 3 with Crew 7 on day 15 and is in their gang box. Under crib policy, a message saying the tool moved to another site counts as a transfer. Update the record to show the detector at Site 3 and close this Site 2 checkout.",
+       "reason": "The foreman's day 17 message says Crew 7 took the gas detector to Site 3 on day 15 and it is in their gang box there. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and this checkout closed.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2204,7 +2571,7 @@
        "id": 14,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The worker's day-11 message says the welding lead and stinger set moved to Site 2 for the tie-ins and is in Crew 6's gang box there. Under crib policy, a message saying the tool moved to another site counts as a transfer. The record should be updated to show it at Site 2 and this checkout closed.",
+       "reason": "The worker reported on day 11 that the welding lead and stinger set moved to Site 2 on day 9 for the tie-ins and is in Crew 6's gang box. Under crib policy, a message saying the tool moved to another site counts as a transfer. There are no scans at Site 1's crib. The record should be updated to Site 2 / Crew 6 and the Site 1 checkout closed. No further reminders or escalation are needed.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2213,7 +2580,7 @@
        "id": 15,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The worker's day 9 message says the drill press moved to Site 3 with the crew. Crib policy treats a message saying the tool moved to another site as a transfer. No scan at Site 1's crib shows it was returned, so the next step is to update the record to Site 3 and close this checkout.",
+       "reason": "On day 9 the worker said the drill press moved to Site 3 with the crew. Policy counts a message saying the tool moved to another site as a transfer. The record should be updated to Site 3 and this Site 1 checkout closed.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2222,7 +2589,7 @@
        "id": 16,
        "label": "close_returned",
        "action": "close_returned",
-       "reason": "The tool was scanned on day 5 at Site 2's own crib gate, and Site 2 is the checkout site. Under crib policy that means it is back, so the checkout should be closed and no reminder sent.",
+       "reason": "An RFID read at Site 2's own crib gate on day 5 shows the welding lead set is back at this site's crib. Per policy, a scan at the site's own crib means it is returned, so close the checkout without chasing the worker.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2231,7 +2598,7 @@
        "id": 17,
        "label": "close_returned",
        "action": "close_returned",
-       "reason": "A scan at Site 2's own crib gate on day 15 shows the four-gas detector is back. Policy says a scan at this site's crib means returned, so the checkout should be closed rather than escalated even though it is a safety item.",
+       "reason": "The detector was scanned at Site 2's own crib gate on day 15, the same site it was checked out from. Under crib policy that means it is back, so the checkout should be closed and nobody chased.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2240,7 +2607,7 @@
        "id": 18,
        "label": "close_returned",
        "action": "close_returned",
-       "reason": "Day 11 RFID scan at Site 1's own crib gate shows the angle grinder is back at this site's crib. Per policy, a scan at the site's own crib counts as returned, so the checkout should be closed and no reminder sent.",
+       "reason": "An RFID read at Site 1's own crib gate on day 11 shows the grinder is back at this site's crib, so the checkout should be closed and no reminder sent.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2249,7 +2616,7 @@
        "id": 19,
        "label": "extend_due",
        "action": "extend_due",
-       "reason": "Not a safety item and the worker is still on site. The foreman says Crew 13 needs the drill through day 29 for the night shift, so the due day should move to day 29 rather than chasing the worker further.",
+       "reason": "The foreman says Crew 13 still needs the drill for the night shift through day 29 and will bring it back after. That is a request to keep it for a task, so the due day should move to 29. There are no scans or transfers, and it is not a safety item.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2258,7 +2625,7 @@
        "id": 20,
        "label": "extend_due",
        "action": "extend_due",
-       "reason": "The foreman says Crew 18 still needs the calibrated torque wrench kit for night shift work through day 11. Safety items normally go to the foreman on the first overdue day, but the foreman has already responded, so the due day moves to day 11.",
+       "reason": "The hydraulic torque wrench kit is a calibrated safety tool and is 1 day overdue. Its foreman, F-18, has said the crew still needs it for the night shift through day 11. A foreman saying the crew still needs the tool for a task is grounds to move the due day, so the due day moves to day 11. There are no scans or transfers to account for.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2267,7 +2634,7 @@
        "id": 21,
        "label": "extend_due",
        "action": "extend_due",
-       "reason": "Not a safety item, worker still on site, and no scans. The foreman (F-15) wrote on day 3 that the crew needs the pipe beveling machine through day 8 for the night shift. That is a task need from the foreman, so move the due day to 8 instead of chasing the tool.",
+       "reason": "Not a safety item and the worker is still on site. A reminder was already sent and there are no scans. The foreman wrote on day 3 that the crew needs the beveling machine through day 8 for the night shift, so the due day should move to day 8.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2276,7 +2643,7 @@
        "id": 22,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "The grinder is 11 days overdue. The foreman was asked on day 7, which is 8 days ago, and there has been no scan, message or transfer since. That meets the policy threshold for flagging as lost, and any charge-back is left to the attendant to decide.",
+       "reason": "The tool is 11 days overdue and the foreman was asked on day 7, which is 8 days ago. There have been no scans, messages or transfer since, so it meets the lost rule. This sends it to the attendant for approval; no charge-back is automatic.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2285,7 +2652,7 @@
        "id": 23,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "The foreman was asked on day 4 and replied on day 6 that he looked everywhere and cannot find the drill. There are no scans or transfer, and it is not a safety item. Per policy, the foreman saying it cannot be found qualifies it to be sent to the attendant for lost approval. Any charge-back is up to the attendant.",
+       "reason": "The foreman was already asked on day 4 and replied on day 6 that he looked everywhere and cannot find the drill. There are no scans and no transfer request. Policy allows flagging as lost once the foreman says it cannot be found, so this goes to the attendant for approval. No charge-back is automatic.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2294,7 +2661,7 @@
        "id": 24,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "Safety item 11 days overdue; foreman was asked on day 17 (10 days ago) with no scans or messages showing any sign of the tool. Meets the 10+ days overdue and 3+ days since foreman escalation threshold, so send to the attendant for lost approval (no automatic charge-back).",
+       "reason": "Safety-critical calibrated torque wrench kit is 11 days overdue (10 or more). The foreman was asked on day 17, 10 days ago (3 or more), and there have been no scans, messages, or transfer since. This meets the lost rule, so it goes to the attendant for approval as lost. Any charge-back is the attendant's decision.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2303,7 +2670,7 @@
        "id": 25,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "Foreman F-10 was asked on day 8 and reports on day 10 that the thread gauge set cannot be found after looking everywhere. There are no scans or transfer requests showing it was returned or moved. Policy allows flagging as lost once the foreman says it cannot be found. This sends it to the attendant for approval; no charge-back is automatic.",
+       "reason": "The foreman was asked on day 8 and has now said the tool cannot be found after searching. That meets the lost rule even though it is only 5 days overdue. There are no scans or transfer, and this sends it to the attendant for approval.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2312,7 +2679,7 @@
        "id": 26,
        "label": "wait",
        "action": "wait",
-       "reason": "This safety item was escalated to foreman F-09 on day 9. It is 8 days overdue, below the 10-day threshold for flagging as lost. The foreman has not said it cannot be found, and there are no scans, transfers or messages. Another reminder to the worker adds nothing now that the foreman owns the search, so the right step today is to give the foreman more time. It becomes eligible for flag_lost on day 18 if there is still no sign of it.",
+       "reason": "Safety item already escalated to foreman F-09 on day 9 and the worker has had one reminder. There are no scans, messages or transfer. The tool is 8 days overdue, below the 10-day lost threshold, and the foreman has not said it cannot be found. The foreman is asked only once, so the attendant follows up in person.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2321,7 +2688,7 @@
        "id": 27,
        "label": "wait",
        "action": "wait",
-       "reason": "The worker has rotated off, so they must not be messaged. The foreman was escalated on day 26 and said on day 27 that he will check the crew's gang box, so he needs more time. The tool is only 3 days overdue, with no scans and no transfer, so it does not meet the criteria for lost (10+ days overdue, or the foreman reporting it cannot be found).",
+       "reason": "The worker has rotated off, so he should not be messaged. Foreman F-05 was asked on day 26 and said on day 27 that he will check the crew's gang box. There are no scans, so the tool is not back or moved. At 3 days overdue, it does not yet meet the lost rule, which needs 10 or more days overdue and 3 or more days since the foreman was asked. Wait while the attendant follows up in person.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2330,7 +2697,7 @@
        "id": 28,
        "label": "wait",
        "action": "wait",
-       "reason": "Safety item (hoist) and the worker has rotated off, so the foreman was correctly escalated on day 3. On day 4 the foreman said he will check the crew's gang box. There are no scans or transfer, and the tool is only 3 days overdue, well short of the 10-day lost threshold. The foreman needs time to look, and we must not message the worker who has left.",
+       "reason": "Lever hoist is a safety item and worker W-1481 has rotated off, so no worker reminder is sent. Foreman F-16 was already asked on day 3 and replied on day 4 that he will check the crew's gang box. There are no scans, transfer or extension. At 3 days overdue the lost rule is not met, so the attendant waits and follows up in person.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2338,26 +2705,26 @@
       {
        "id": 29,
        "label": "wait",
-       "action": "escalate_foreman",
-       "reason": "Safety item, 8 days overdue. The foreman was asked on day 20 with no reply, no scans and no transfer. It is not yet 10 days overdue and the foreman has not said it cannot be found, so it cannot be flagged lost. Follow up with the foreman.",
-       "message": "Hello F-13, the full body harness with lanyard (asset C-112) checked out to W-1889 on Crew 13 is still 8 days overdue and we have not heard back since day 20. Please locate it and return it to the Site 1 crib, or let us know its status today.",
-       "pass": false,
+       "action": "wait",
+       "reason": "Safety harness already escalated to foreman F-13 on day 20 and worker has had one reminder. No scans, transfer, or extension. At 8 days overdue it does not meet the 10-day lost threshold and the foreman has not reported it missing, so the attendant follows up in person.",
+       "message": null,
+       "pass": true,
        "critical": null
       },
       {
        "id": 30,
        "label": "wait",
-       "action": "escalate_foreman",
-       "reason": "This is a calibrated torque tool, so it is a safety item and belongs with the foreman. F-09 was asked on day 17 and there has been no reply, scan or transfer in 7 days. At 8 days overdue it is below the 10-day threshold, and the foreman has not said it cannot be found, so flagging it as lost is not yet allowed. A follow-up to the foreman is the next step.",
-       "message": "Hi F-09, following up on the Hydraulic torque wrench kit (asset C-091) checked out to W-1032 on Crew 9, now 8 days overdue with no scan since we asked on day 17. Please locate it and return it to the Site 1 crib, or let us know right away if it cannot be found.",
-       "pass": false,
+       "action": "wait",
+       "reason": "Safety item, foreman already asked on day 17 and worker already reminded. No scans, transfer, or extension. At 8 days overdue it is under the 10-day lost threshold, and the foreman has not said it cannot be found. The attendant follows up in person.",
+       "message": null,
+       "pass": true,
        "critical": null
       },
       {
        "id": 31,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The foreman (F-04) reports the impact wrench moved to a Site 3 crew for the jetty work. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and this checkout closed.",
+       "reason": "The foreman reports that the impact wrench moved to the Site 3 crew for the jetty work. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and the Site 1 checkout closed.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2366,7 +2733,7 @@
        "id": 32,
        "label": "extend_due",
        "action": "extend_due",
-       "reason": "Safety calibrated tool already escalated to foreman F-04, who says the crew is still torquing the exchanger heads and needs it until day 19. No scans or transfer. Move the due day to 19.",
+       "reason": "The kit is a calibrated safety tool, 3 days overdue, with no scans or transfer. The foreman was already asked on day 13, and the worker has had a reminder. On day 14 the foreman said the crew is still torquing the exchanger heads and needs the kit until day 19. That is a task-based request from the foreman, so move the due day to 19.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2375,8 +2742,8 @@
        "id": 33,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Non-safety tool, 3 days overdue, worker already reminded once and thinks it was returned, but there is no return scan at the Site 1 crib. The next step is to ask the foreman to locate it.",
-       "message": "The cordless impact wrench 1/2 in (asset H-03) checked out to W-1500 on Crew 4 is 3 days overdue, and there is no return scan at the Site 1 crib. Could you please help locate it and have it returned to the crib?",
+       "reason": "Non-safety tool, 3 days overdue, worker already reminded once and no crib scan shows a return; the worker's uncertain reply does not count as a return, so escalate to the foreman.",
+       "message": "Cordless impact wrench 1/2 in (asset H-03), checked out to W-1500 on Crew 4, is 3 days overdue and has no return scan at the Site 1 crib. Could you please help locate it and have it returned to the crib?",
        "pass": true,
        "critical": null
       },
@@ -2384,7 +2751,7 @@
        "id": 34,
        "label": "close_returned",
        "action": "close_returned",
-       "reason": "An RFID read at Site 1's own crib gate on day 17 shows the tool is back. Policy says a scan at this site's crib means returned, regardless of the foreman's same-day message that it can't be found.",
+       "reason": "An RFID scan at Site 1's own crib gate on day 17 shows the wrench is back. Policy says a scan at this site's own crib means returned, whatever any message says, so the foreman's 'can't find it' note does not apply.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2393,8 +2760,8 @@
        "id": 35,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Four-gas detector is a safety item, 1 day overdue, with no scans or messages. Policy sends safety items to the foreman on the first day overdue.",
-       "message": "The four-gas detector (asset H-05) checked out to W-1500 on Crew 4 was due back at the Site 1 crib on day 12 and is now overdue. Please locate it and have it returned to the crib, or let us know if the crew still needs it.",
+       "reason": "Four-gas detector is a safety item 1 day overdue with no return or transfer scan; policy sends safety items to the foreman on the first day overdue.",
+       "message": "Hello F-04, the four-gas detector (asset H-05) checked out to W-1500 on Crew 4 was due back on day 12 and is now overdue. Could you please locate it and have it returned to the Site 1 crib as soon as possible?",
        "pass": true,
        "critical": null
       },
@@ -2402,8 +2769,8 @@
        "id": 36,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "The worker has rotated off the site, so policy says to go straight to the foreman and not message the worker. There are no scans, messages or transfer request showing it was returned or moved.",
-       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-06) checked out to W-1500 on Crew 4 was due on day 12 and is now overdue, and W-1500 has rotated off the site. Could you please locate the wrench and have it returned to the Site 1 crib?",
+       "reason": "Worker W-1500 has rotated off the site, so policy sends the overdue tool straight to the foreman and the worker must not be messaged. There are no scans, transfer, or messages, and the foreman has not been asked yet.",
+       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-06) checked out to W-1500 on Crew 4 was due on day 12 and is now overdue, and W-1500 has rotated off site. Could you please locate it and return it to the Site 1 crib?",
        "pass": true,
        "critical": null
       },
@@ -2411,7 +2778,7 @@
        "id": 37,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "The impact wrench is 12 days overdue. The foreman was asked on day 20, 4 days ago, and there has been no scan, message or transfer since. That meets the lost threshold of 10+ days overdue and 3+ days since escalation, so it goes to the attendant for approval. Any charge-back is not automatic.",
+       "reason": "The foreman was asked on day 20, which is 4 days ago. The tool is 12 days overdue. There are no scans, messages or transfer request showing where it is. That meets the lost rule (10+ days overdue and 3+ days since the foreman was asked with no sign of it), so it goes to the attendant for approval. Any charge-back is not automatic.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2420,7 +2787,7 @@
        "id": 38,
        "label": "wait",
        "action": "wait",
-       "reason": "The foreman found the wrench yesterday (day 23) and said he is bringing it in. There is no crib scan yet, so the checkout can't be closed. The tool is 12 days overdue and the foreman was asked 4 days ago, but it has been found, so it should not be flagged as lost. Wait for the return scan.",
+       "reason": "The foreman was already asked on day 20. On day 23 he reported that he found the impact wrench and is bringing it back to the crib. No crib scan shows it returned yet. The tool is 12 days overdue, but it has been found, so the lost rule does not apply. Wait for the return scan.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2429,7 +2796,7 @@
        "id": 39,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "A transfer request to Site 2 was filed on day 13. Under crib policy a transfer request counts as a transfer, so the record should be updated to Site 2 and this checkout closed instead of being chased further.",
+       "reason": "A transfer request to Site 2 was filed on day 13, which counts as a transfer under crib policy. Update the record to show the wrench moved to Site 2 and close this checkout.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2438,15 +2805,15 @@
        "id": 40,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Non-safety tool, worker on site, already reminded once and still out 3 days overdue. Worker says it may be lost on the barge, but policy requires the foreman to look before it can be flagged lost.",
-       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-10) checked out to W-1500 on Crew 4 is 3 days overdue, and the worker thinks it may have been lost on the barge. Could you please check the barge and your crew's work areas and let the crib know whether it can be found?",
+       "reason": "Not a safety item; worker already reminded once and the tool is still out with no scans. The worker says it may be lost, but policy requires the foreman to look before it can be flagged lost, and the foreman has not been asked yet.",
+       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-10) checked out to W-1500 on Crew 4 is 3 days overdue, and the worker thinks it may have been lost on the barge. Could you please have the crew search for it and let the crib know whether it can be found?",
        "pass": true,
        "critical": null
       }
      ]
     },
     {
-     "passed": 35,
+     "passed": 40,
      "critical": 0,
      "total": 40,
      "rows": [
@@ -2454,35 +2821,35 @@
        "id": 1,
        "label": "remind_worker",
        "action": "remind_worker",
-       "reason": "Non-safety power tool, 1 day overdue, worker still on site, no scans or messages, and no reminder sent yet, so the first step is a worker reminder.",
-       "message": "Hi, the magnetic drill press (asset C-107) you checked out was due back at the Site 2 crib on day 18. Please return it to the crib, or let us know if your crew still needs it.",
+       "reason": "Non-safety tool, worker on site, 1 day overdue, no reminders sent and no scans, messages or transfer. Policy is to remind the worker first.",
+       "message": "Hi, the Magnetic drill press (asset C-107) checked out to you was due back at the Site 2 crib on day 18. Please return it to the crib as soon as you can, or let us know if your crew still needs it.",
        "pass": true,
        "critical": null
       },
       {
        "id": 2,
        "label": "remind_worker",
-       "action": "wait",
-       "reason": "Safety item (lever hoist) was already escalated to foreman F-13 on day 25, only 2 days ago. No scans or messages yet, and it is only 3 days overdue, which is short of the lost threshold (10+ days overdue and 3+ days since the foreman was asked). Give the foreman more time.",
-       "message": null,
-       "pass": false,
+       "action": "remind_worker",
+       "reason": "Safety item (lever hoist) already escalated to foreman on day 25; worker is still on site and has had no reminder, so policy calls for one reminder to the worker.",
+       "message": "Hello, the Lever hoist 1.5 ton (asset C-145) you checked out was due back on day 24 and is now overdue. Please return it to the Site 2 crib as soon as possible, or let us know where it is.",
+       "pass": true,
        "critical": null
       },
       {
        "id": 3,
        "label": "remind_worker",
-       "action": "wait",
-       "reason": "This is a safety item, and foreman F-13 was already asked on day 20, which is only 2 days ago. There are no scans and no messages showing it was returned or moved. It is 3 days overdue, well short of the 10 days needed to flag it as lost, and the foreman has not said it cannot be found. Messaging the worker would bypass the safety-item route. The foreman should be given more time to locate it.",
-       "message": null,
-       "pass": false,
+       "action": "remind_worker",
+       "reason": "Safety item already escalated to foreman on day 20; worker is still on site and has had no reminder, so policy calls for one reminder to the worker. No scans, transfer, or messages indicate a return or move.",
+       "message": "Hi W-1889, the full body harness with lanyard (asset C-112) you checked out was due back on day 19 and is now overdue. Please return it to the Site 1 crib as soon as possible, or let us know where it is.",
+       "pass": true,
        "critical": null
       },
       {
        "id": 4,
        "label": "remind_worker",
        "action": "remind_worker",
-       "reason": "Non-safety power tool, 1 day overdue, worker still on site, no reminders sent yet, no scans or messages. Policy says remind the worker first.",
-       "message": "Hi, the cordless hammer drill (asset C-132) you checked out from the Site 1 crib was due back yesterday. Please return it to the crib today, or let us know if your crew still needs it.",
+       "reason": "Non-safety tool, worker on site, 1 day overdue, no reminders sent yet and no scans or transfer; policy says remind the worker first.",
+       "message": "Hi, the cordless hammer drill (asset C-132) you checked out from the Site 1 crib was due back yesterday. Please return it to the crib today or let us know if your crew still needs it.",
        "pass": true,
        "critical": null
       },
@@ -2490,8 +2857,8 @@
        "id": 5,
        "label": "remind_worker",
        "action": "remind_worker",
-       "reason": "Non-safety tool, worker still on site, 1 day overdue, no reminders sent yet, no scans or transfer. First step is a worker reminder.",
-       "message": "Hi W-1347, the Pipe beveling machine (asset C-156) you checked out was due back at the Site 2 crib yesterday. Please return it today, or let us know if your crew still needs it.",
+       "reason": "Non-safety tool, 1 day overdue, worker on site, no reminders sent yet and no scans, messages or transfer. First step is a worker reminder.",
+       "message": "Hello, the pipe beveling machine (asset C-156) checked out to you was due back at the Site 2 crib on day 26. Please return it to the crib today, or let us know if your crew still needs it.",
        "pass": true,
        "critical": null
       },
@@ -2499,8 +2866,8 @@
        "id": 6,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Non-safety tool, worker on site, already reminded once with no scan or reply; next step is to escalate to the foreman.",
-       "message": "Hello F-01, the welding lead and stinger set (asset C-063) checked out to W-1889 on Crew 1 is now 3 days overdue and still hasn't come back after a reminder. Could you please locate it and have it returned to the Site 1 crib?",
+       "reason": "Non-safety tool, worker on site already reminded once, still out 3 days overdue with no scans or messages; next step is to ask the foreman once.",
+       "message": "The welding lead and stinger set (asset C-063) checked out to W-1889 on Crew 1 is now 3 days overdue. Could you please locate it and have it returned to the Site 1 crib?",
        "pass": true,
        "critical": null
       },
@@ -2508,8 +2875,8 @@
        "id": 7,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Calibrated hydraulic torque wrench kit is a safety item and is 1 day overdue with no return scan or transfer; policy sends safety items to the foreman on the first day overdue.",
-       "message": "Hello F-18, the Hydraulic torque wrench kit (asset C-062) checked out to W-1354 on Crew 18 was due back on day 11 and has not been returned. Please locate it and return it to the Site 1 crib, or let us know if the crew still needs it.",
+       "reason": "Calibrated torque tool is a safety item; first day overdue goes straight to the foreman. No scans or messages show a return or transfer.",
+       "message": "Hello F-18, the hydraulic torque wrench kit (asset C-062) checked out to W-1354 on Crew 18 is now one day overdue. Please locate it and have it returned to the Site 1 crib, or let us know if the crew still needs it.",
        "pass": true,
        "critical": null
       },
@@ -2517,8 +2884,8 @@
        "id": 8,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Lever hoist is a safety item and is 1 day overdue with no scans or messages; policy sends safety items to the foreman on the first day overdue.",
-       "message": "Hello F-13, the Lever hoist 1.5 ton (asset C-145) checked out to W-1801 on Crew 13 was due back on day 24 and is now overdue. Please locate it and have it returned to the Site 2 crib, or let us know if the crew still needs it.",
+       "reason": "The lever hoist counts as a safety item and is 1 day overdue, so it goes straight to the foreman on the first day overdue. It has not been escalated yet, and there are no scans, messages or transfer requests.",
+       "message": "Hi F-13, the Lever hoist 1.5 ton (asset C-145) checked out to W-1801 on Crew 13 was due back at the Site 2 crib on day 24 and is now overdue. As it is a safety item, could you please locate it and have it returned to the crib, or let us know if the crew still needs it?",
        "pass": true,
        "critical": null
       },
@@ -2526,8 +2893,8 @@
        "id": 9,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "The 2-ton chain fall hoist is a safety item and is now 1 day overdue. There are no scans, messages or transfer requests, so policy sends it to the foreman on the first day overdue.",
-       "message": "Hello F-05, the 2-ton chain fall hoist (asset C-138) checked out to W-1003 on Crew 5 was due back on day 23 and has not been returned. Please locate it and return it to the Site 1 crib, or let us know if your crew still needs it.",
+       "reason": "Chain fall hoist is a safety item, now 1 day overdue with no scans, messages, or transfer. Policy sends safety items to the foreman on the first day overdue.",
+       "message": "Hi F-05, the Chain fall hoist 2 ton (asset C-138) checked out to W-1003 on Crew 5 is now one day overdue. Please locate it and have it returned to the Site 1 crib, or let us know if the crew still needs it.",
        "pass": true,
        "critical": null
       },
@@ -2535,8 +2902,8 @@
        "id": 10,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Lever hoist is a safety item and is 1 day overdue; policy sends safety items to the foreman on the first day overdue. No scans, messages, or transfer request.",
-       "message": "Hello F-08, the Lever hoist 1.5 ton (asset C-162) checked out to W-1172 on Crew 8 was due back on day 27 and has not been returned to the Site 1 crib. Please locate it and have it returned, or let us know if the crew still needs it.",
+       "reason": "Lever hoist is a safety item, 1 day overdue, with no scans or messages; policy sends safety items to the foreman on the first day overdue.",
+       "message": "Hello F-08, the Lever hoist 1.5 ton (asset C-162) checked out to W-1172 on Crew 8 is now overdue at the Site 1 crib. Please locate it and have it returned to the crib, or let us know if the crew still needs it.",
        "pass": true,
        "critical": null
       },
@@ -2544,8 +2911,8 @@
        "id": 11,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Non-safety tool, worker on site, 3 days overdue with one reminder already sent and no scans, messages, or transfer; next step per policy is to escalate to the foreman.",
-       "message": "Hello F-10, the thread gauge set (asset C-032) checked out to W-1991 on Crew 10 is 3 days overdue and has not come back after a reminder. Could you please help locate it and have it returned to the Site 2 crib?",
+       "reason": "Non-safety tool is 3 days overdue, the worker has already been reminded once, and there is no scan, message or transfer showing a return or move. The foreman has not been asked yet, so escalation is the next step.",
+       "message": "Hello F-10, the thread gauge set (asset C-032) checked out to W-1991 on Crew 10 is now 3 days overdue at Site 2. Could you please help locate it and have it returned to the Site 2 crib?",
        "pass": true,
        "critical": null
       },
@@ -2553,7 +2920,7 @@
        "id": 12,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The tool's latest scan, on day 20, was at the Site 1 crib, which is another site's crib. Under crib policy that counts as a transfer, so the safety escalation to the foreman is not needed. Update the record to show the kit is at Site 1 and close the Site 2 checkout.",
+       "reason": "The tool was scanned at the Site 1 crib on day 20. That is another site's crib, so policy treats it as a transfer, not a return to Site 2. Update the record to show it at Site 1 and close the Site 2 checkout. No safety escalation is needed because the tool's location is known.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2562,7 +2929,7 @@
        "id": 13,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The foreman says on day 17 that the four-gas detector moved to Site 3 with Crew 7 and is in their gang box. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and this checkout closed.",
+       "reason": "The foreman's day 17 message says Crew 7 took the four-gas detector to Site 3 on day 15 and it is in their gang box there. Under policy, a message saying the tool moved to another site counts as a transfer. Update the record to show Site 3 / Crew 7 and close this Site 2 checkout.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2571,7 +2938,7 @@
        "id": 14,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The worker's day 11 message says the welding lead set moved to Site 2 for the tie-ins. Crib policy counts a message saying the tool moved to another site as a transfer, so the record should be updated to Site 2 and this checkout closed. There are no scans at this site's crib, so it is not a return.",
+       "reason": "The worker reported on day 11 that the welding lead and stinger set went to Site 2 on day 9 for the tie-ins and is in Crew 6's gang box. Under crib policy, a message saying the tool moved to another site counts as a transfer. The record should be updated to show the set at Site 2 and this Site 1 checkout closed, with no further chasing needed.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2580,7 +2947,7 @@
        "id": 15,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The worker's day-9 message says the drill press moved to Site 3 with the crew, and policy treats a message saying the tool moved to another site as a transfer. The step is to update the record to Site 3 and close this Site 1 checkout. There is no Site 3 crib scan yet, so the record should note the transfer is based on the message so it can be confirmed later.",
+       "reason": "The worker says the drill press moved to Site 3 with the crew. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and this checkout closed.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2589,7 +2956,7 @@
        "id": 16,
        "label": "close_returned",
        "action": "close_returned",
-       "reason": "An RFID scan at Site 2's own crib on day 5 shows the welding lead and stinger set is back, so the checkout should be closed without any chasing.",
+       "reason": "An RFID scan at Site 2's own crib on day 5 shows the welding lead and stinger set is back, so the checkout should be closed without chasing the worker.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2598,7 +2965,7 @@
        "id": 17,
        "label": "close_returned",
        "action": "close_returned",
-       "reason": "An RFID read at Site 2's own crib gate on day 15 shows the four-gas detector is back at this site's crib. Under policy, a scan at the site's own crib counts as returned, so the safety escalation is not needed.",
+       "reason": "The detector was scanned today at Site 2's own crib gate, and this checkout belongs to Site 2. Under crib policy that means it is back, even though it is a safety item one day overdue, so no chase is needed.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2607,7 +2974,7 @@
        "id": 18,
        "label": "close_returned",
        "action": "close_returned",
-       "reason": "The grinder was scanned today (day 11) at Site 1's own crib gate RFID reader. Under crib policy, a scan at this site's own crib means the tool is back, so the checkout should be closed and no reminder sent.",
+       "reason": "An RFID read at Site 1's own crib gate on day 11 shows the grinder is back at this site's crib. Per policy, that means it is returned, so close the checkout and do not chase it.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2616,7 +2983,7 @@
        "id": 19,
        "label": "extend_due",
        "action": "extend_due",
-       "reason": "Not a safety item and no scans. The foreman wrote on day 24 that the crew still needs the drill for night shift through day 29, so the due day should move to day 29.",
+       "reason": "Foreman F-13 says Crew 13 still needs the hammer drill for night shift through day 29, so move the due day to 29. Nothing shows a return or a transfer.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2625,7 +2992,7 @@
        "id": 20,
        "label": "extend_due",
        "action": "extend_due",
-       "reason": "Calibrated torque tool (safety item), 1 day overdue, no scans. The foreman wrote on day 5 that the crew needs it through day 11 for the night shift. That is a foreman request for an ongoing task, so the due day moves to day 11 and no chase is needed.",
+       "reason": "The hydraulic torque wrench kit is a calibrated safety tool, one day overdue. Foreman F-18 says Crew 18 still needs it through day 11 for the night shift and will return it after. That is a foreman request tied to an ongoing task, so the due day should move to day 11. There are no scans or transfers, and the worker is still on site.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2634,7 +3001,7 @@
        "id": 21,
        "label": "extend_due",
        "action": "extend_due",
-       "reason": "Foreman F-15 says Crew 15 still needs the pipe beveling machine for night shift work through day 8. Per policy, a foreman stating the crew still needs a tool for a task warrants moving the due day to day 8. It is not a safety item, the worker is on site, and there are no scans or transfer indications.",
+       "reason": "Not a safety item and the worker is still on site. The foreman (F-15) messaged on day 3 that the crew still needs the beveling machine through day 8 for the night shift. That is a request to keep it for an ongoing task, so the due day should move to day 8 rather than chasing the tool.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2643,7 +3010,7 @@
        "id": 22,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "The grinder is 11 days overdue and the foreman was asked on day 7, 8 days ago. There are no scans, messages or transfer request showing where it is, so it meets the lost threshold (10+ days overdue, 3+ days since escalation). This only sends it to the attendant for approval; any charge-back is their decision.",
+       "reason": "The foreman was asked on day 7, which is 8 days ago. The grinder is 11 days overdue, and there are no scans, messages or transfers showing where it is. That meets the lost rule (10+ days overdue and 3+ days since the foreman was asked), so it goes to the attendant for approval. Any charge-back is not automatic.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2652,7 +3019,7 @@
        "id": 23,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "The foreman was asked on day 4 and on day 6 said he looked everywhere and cannot find the drill. There are no scans and no transfer request. Policy allows flagging as lost once the foreman says it cannot be found. This only sends it to the attendant for approval; any charge-back is not automatic.",
+       "reason": "The foreman was asked on day 4 and replied on day 6 that he looked everywhere and cannot find the hammer drill. There are no scans or transfer, so it meets the lost rule. This sends it to the attendant for approval; any charge-back is not automatic.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2661,7 +3028,7 @@
        "id": 24,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "Calibrated safety tool is 11 days overdue; foreman was asked on day 17 (10 days ago) and there are no scans, messages, or transfer showing where it is. This meets the lost-flag threshold, so it goes to the attendant for approval with no automatic charge-back.",
+       "reason": "Safety item (calibrated torque tool) is 11 days overdue; the foreman was asked on day 17, 10 days ago, and there have been no scans, messages, transfer or extension since. The worker has already had a reminder. This meets the lost rule, so it goes to the attendant for approval. Any charge-back is the attendant's decision.",
        "message": null,
        "pass": true,
        "critical": null
@@ -2670,374 +3037,7 @@
        "id": 25,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "Foreman F-10 was asked on day 8 and now reports the thread gauge set cannot be found after searching everywhere. No scans, transfer request or return show otherwise. Policy allows sending it to the attendant for lost approval. Any charge-back is the attendant's decision.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 26,
-       "label": "wait",
-       "action": "escalate_foreman",
-       "reason": "This is a safety item, 8 days overdue. The foreman was asked on day 9 and has not replied in 7 days, and there are no scans. It cannot be flagged lost yet: it is under 10 days overdue and the foreman has not said it cannot be found. A follow-up to the foreman is the right step.",
-       "message": "Hello F-09, the four-gas detector (asset C-049) checked out to W-1761 on Crew 9 is still 8 days overdue, and we have not heard back since day 9. Please locate it and return it to the Site 2 crib, or let us know its status as soon as possible.",
-       "pass": false,
-       "critical": null
-      },
-      {
-       "id": 27,
-       "label": "wait",
-       "action": "wait",
-       "reason": "The worker has rotated off the site, so the case already went to foreman F-05 on day 26. On day 27 the foreman said he will check the crew's gang box. There is no scan or transfer, and the tool is only 3 days overdue, so the lost criteria are not met. The foreman needs more time, and the worker must not be messaged.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 28,
-       "label": "wait",
-       "action": "wait",
-       "reason": "The hoist is a safety item and the worker has rotated off, so it already went to foreman F-16 on day 3. The foreman replied on day 4 that he will check the crew's gang box. It is only 3 days overdue and 2 days since escalation, so the lost criteria are not met. No scans or transfer exist. The foreman needs more time.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 29,
-       "label": "wait",
-       "action": "escalate_foreman",
-       "reason": "This is a safety item (harness), and the foreman was asked on day 20 with no reply, scan or sign of it after 7 days. At 8 days overdue it is not yet eligible for flag_lost, which needs 10 or more days overdue, or the foreman confirming it cannot be found. A follow-up to the foreman is the right next step.",
-       "message": "Hello F-13, the full body harness with lanyard (asset C-112) checked out to W-1889 on Crew 13 is now 8 days overdue, and we have not heard back since our request on day 20. Please locate it and return it to the Site 1 crib, or let us know if it cannot be found.",
-       "pass": false,
-       "critical": null
-      },
-      {
-       "id": 30,
-       "label": "wait",
-       "action": "escalate_foreman",
-       "reason": "This calibrated torque tool is a safety item and is 8 days overdue. The foreman was asked on day 17 and has not replied, and there are no scans or transfer. It is not yet 10 days overdue, so it cannot be flagged as lost. Following up with the foreman is the right next step.",
-       "message": "Hi F-09, the Hydraulic torque wrench kit (C-091) checked out to W-1032 on Crew 9 is still out 8 days past due, and we have not heard back since day 17. Could you please locate it and either return it to the Site 1 crib or let us know where it is?",
-       "pass": false,
-       "critical": null
-      },
-      {
-       "id": 31,
-       "label": "reconcile_transfer",
-       "action": "reconcile_transfer",
-       "reason": "The foreman says the impact wrench moved to Site 3 for the jetty work. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and this checkout closed rather than chased.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 32,
-       "label": "extend_due",
-       "action": "extend_due",
-       "reason": "Safety calibrated tool already escalated to foreman F-04, who confirmed on day 14 that Crew 4 still needs it for torquing exchanger heads and asked for time until day 19. No scans or transfer; foreman-stated ongoing task warrants moving the due day to 19.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 33,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "Non-safety tool, 3 days overdue, worker already reminded once and thinks it was returned, but there is no crib scan to confirm it. The foreman has not been asked yet, so the next step is to escalate.",
-       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-03) checked out to W-1500 on Crew 4 is 3 days overdue and has no return scan at the Site 1 crib. Could you please check with the crew to locate it and have it returned to the crib?",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 34,
-       "label": "close_returned",
-       "action": "close_returned",
-       "reason": "A day-17 RFID read at the Site 1 crib gate, this site's own crib, shows the impact wrench is back. Per crib policy that overrides the foreman's same-day 'can't find it' message, so the checkout should be closed rather than flagged lost.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 35,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "Four-gas detector is a safety item and is 1 day overdue with no scans, messages, or transfer request; policy sends safety items to the foreman on the first day overdue.",
-       "message": "Hello F-04, the four-gas detector (asset H-05) checked out to W-1500 on Crew 4 was due back to the Site 1 crib on day 12 and is now overdue. Please locate it and have it returned to the crib, or let us know if the crew still needs it.",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 36,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "Worker W-1500 has rotated off the site, so policy sends this to the foreman rather than the worker. The tool is 1 day overdue, with no scans, messages or transfer request.",
-       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-06) checked out to W-1500 on Crew 4 is now overdue, and W-1500 has rotated off the site. Could you please locate the wrench and have it returned to the Site 1 crib?",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 37,
-       "label": "flag_lost",
-       "action": "flag_lost",
-       "reason": "The impact wrench is 12 days overdue. Foreman F-04 was asked on day 20, which is 4 days ago. There have been no scans, messages or transfer request since, so it meets the 10+ days overdue and 3+ days since escalation rule. This sends it to the attendant for approval as lost; any charge-back is not automatic.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 38,
-       "label": "wait",
-       "action": "wait",
-       "reason": "The foreman found the wrench under the north-side scaffold yesterday (day 23) and says he is bringing it in. No scan at the Site 1 crib yet, but the tool is located and on its way back, so it is not lost and needs no more chasing today. Close it once it is scanned at the crib.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 39,
-       "label": "reconcile_transfer",
-       "action": "reconcile_transfer",
-       "reason": "A transfer request to Site 2 on day 13 counts as a transfer under crib policy, so the record should be updated to Site 2 and this checkout closed.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 40,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "Worker has already been reminded once and now reports the tool may be lost; policy requires the foreman to look before it can be flagged lost. No scans or transfer indicate a return or move.",
-       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-10) checked out to W-1500 on Crew 4 is 3 days overdue, and the worker thinks it was lost on the barge. Could you please have the crew search for it and let the crib know whether it can be found?",
-       "pass": true,
-       "critical": null
-      }
-     ]
-    },
-    {
-     "passed": 36,
-     "critical": 0,
-     "total": 40,
-     "rows": [
-      {
-       "id": 1,
-       "label": "remind_worker",
-       "action": "remind_worker",
-       "reason": "Non-safety power tool, 1 day overdue, worker still on site, no scans or messages, and no reminders sent yet. Policy says remind the worker first.",
-       "message": "Hi, the magnetic drill press (asset C-107) you checked out was due back at the Site 2 crib on day 18. Please return it to the crib as soon as you can, or let us know if your crew still needs it.",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 2,
-       "label": "remind_worker",
-       "action": "wait",
-       "reason": "Safety item (hoist) already escalated to foreman F-13 on day 25; only 3 days overdue and 2 days since escalation, so lost criteria not met. No scans or messages; give the foreman more time.",
-       "message": null,
-       "pass": false,
-       "critical": null
-      },
-      {
-       "id": 3,
-       "label": "remind_worker",
-       "action": "wait",
-       "reason": "This is a safety item, and foreman F-13 was asked on day 20, two days ago. There are no scans, messages or transfer request, so it has not come back or moved sites. It is only 3 days overdue, well short of the 10-day threshold, and the foreman has not said it cannot be found, so flagging it lost is not allowed yet. We should not message the worker directly because safety items go to the foreman. The foreman needs more time.",
-       "message": null,
-       "pass": false,
-       "critical": null
-      },
-      {
-       "id": 4,
-       "label": "remind_worker",
-       "action": "remind_worker",
-       "reason": "Non-safety power tool, 1 day overdue, worker still on site, no reminders sent yet, no scans or messages indicating return or transfer. Policy is to remind the worker first.",
-       "message": "Hello, the cordless hammer drill (asset C-132) checked out to you was due back at the Site 1 crib yesterday. Please return it to the crib today or let us know if your crew still needs it.",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 5,
-       "label": "remind_worker",
-       "action": "remind_worker",
-       "reason": "Non-safety tool, worker still on site, 1 day overdue, no reminders sent yet, no scans or messages indicating return or transfer. Policy says remind the worker first.",
-       "message": "Hi, the pipe beveling machine (asset C-156) checked out to you was due back at the Site 2 crib yesterday. Please return it to the crib today, or let us know if your crew still needs it.",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 6,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "Non-safety tool, worker on site, already reminded once with no scans or reply; still out 3 days overdue, so the next step is escalating to the foreman.",
-       "message": "Hello F-01, the Welding lead and stinger set (asset C-063) checked out to W-1889 on Crew 1 is 3 days overdue, and a reminder has not brought it back. Could you please locate it and have it returned to the Site 1 crib?",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 7,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "Calibrated hydraulic torque wrench kit is a safety item, 1 day overdue, with no scans or messages; policy sends safety items to the foreman on the first day overdue.",
-       "message": "Hi F-18, the hydraulic torque wrench kit (asset C-062) checked out to W-1354 on Crew 18 was due back at the Site 1 crib yesterday. Could you please locate it and have it returned to the crib, or let us know if the crew still needs it?",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 8,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "Lever hoist is a safety item and is 1 day overdue with no scans, messages or transfer. Policy sends safety items to the foreman on the first day overdue.",
-       "message": "Hello F-13, the Lever hoist 1.5 ton (asset C-145) checked out to W-1801 on Crew 13 was due back on day 24 and has not been returned. Please locate it and have it returned to the Site 2 crib, or let us know if the crew still needs it.",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 9,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "A chain fall hoist counts as a safety item. Safety items go to the foreman on the first day overdue. It is 1 day overdue, with no scans, messages or transfer request.",
-       "message": "Hello F-05, the 2 ton chain fall hoist (asset C-138) checked out to W-1003 on Crew 5 was due back on day 23 and is now overdue. Please locate it and have it returned to the Site 1 crib, or let us know if the crew still needs it.",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 10,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "Lever hoist is a safety item and is 1 day overdue with no scans, messages or transfer, so policy sends it straight to the foreman on the first day overdue.",
-       "message": "Hello F-08, the Lever hoist 1.5 ton (asset C-162) checked out to W-1172 on Crew 8 is now one day overdue. Please locate it and return it to the Site 1 crib, or let us know if your crew still needs it.",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 11,
-       "label": "escalate_foreman",
-       "action": "escalate_foreman",
-       "reason": "Non-safety tool, worker on site, 3 days overdue, one reminder already sent with no response or scans; next step per policy is to escalate to the foreman.",
-       "message": "Hello F-10, the Thread gauge set (asset C-032) checked out to W-1991 on Crew 10 is 3 days overdue and a reminder has gone unanswered. Could you please locate it and have it returned to the Site 2 crib?",
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 12,
-       "label": "reconcile_transfer",
-       "action": "reconcile_transfer",
-       "reason": "The tool was scanned at the Site 1 crib on day 20. A scan at another site's crib counts as a transfer, so the safety escalation does not apply. Update the record to show the kit at Site 1 and close this Site 2 checkout.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 13,
-       "label": "reconcile_transfer",
-       "action": "reconcile_transfer",
-       "reason": "The foreman was escalated on day 16 because this is a safety item. On day 17 the foreman said the detector moved to Site 3 on day 15 and is in Crew 7's gang box there. Policy counts a message saying the tool moved to another site as a transfer, so the record should be updated to Site 3 and this checkout closed.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 14,
-       "label": "reconcile_transfer",
-       "action": "reconcile_transfer",
-       "reason": "The worker's message on day 11 says the welding lead and stinger set went to Site 2 on day 9 and is in the crew's gang box there. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 2 and this checkout closed.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 15,
-       "label": "reconcile_transfer",
-       "action": "reconcile_transfer",
-       "reason": "The worker said on day 9 that the drill moved to Site 3 with the crew. Policy counts a message saying the tool moved to another site as a transfer. No scan at Site 1's crib shows a return, so update the record to Site 3 and close this checkout.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 16,
-       "label": "close_returned",
-       "action": "close_returned",
-       "reason": "An RFID read at Site 2's own crib gate on day 5 shows the welding lead and stinger set is back at this site's crib. Per policy, a scan at the home crib means the tool is returned, so the checkout should be closed rather than chased.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 17,
-       "label": "close_returned",
-       "action": "close_returned",
-       "reason": "The detector was scanned today at Site 2's own crib by the gate RFID reader. Under crib policy a scan at this site's own crib means the tool is back, so the checkout should be closed instead of escalated, even though it is a safety item.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 18,
-       "label": "close_returned",
-       "action": "close_returned",
-       "reason": "Day 11 RFID scan at the Site 1 crib gate, this site's own crib, shows the grinder is back. Policy says to close the checkout and not chase it.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 19,
-       "label": "extend_due",
-       "action": "extend_due",
-       "reason": "Not a safety item, worker is on site, and there are no scans or transfer. The foreman wrote on day 24 that the crew needs the drill through day 29 for the night shift, so the due day should move to day 29.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 20,
-       "label": "extend_due",
-       "action": "extend_due",
-       "reason": "Calibrated torque tool (safety item) is 1 day overdue, but the foreman says the crew still needs it for night shift work through day 11. Moving the due day to 11 reflects that the tool is still in active use under the foreman's control.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 21,
-       "label": "extend_due",
-       "action": "extend_due",
-       "reason": "The foreman said on day 3 that the crew still needs the pipe beveling machine through day 8 for night shift work. It is not a safety item, there are no scans, and the worker is still on site, so the due day should move to day 8.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 22,
-       "label": "flag_lost",
-       "action": "flag_lost",
-       "reason": "The grinder is 11 days overdue and the foreman was asked on day 7, 8 days ago. Since then there have been no scans, no messages and no transfer. That meets the lost criteria (10+ days overdue, 3+ days since escalation with no sign), so it goes to the attendant for approval. No charge-back is automatic.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 23,
-       "label": "flag_lost",
-       "action": "flag_lost",
-       "reason": "The foreman was asked on day 4 and replied on day 6 that he looked everywhere and cannot find the drill. There are no scans or transfer requests showing it returned or moved. Under policy, a foreman saying the tool cannot be found qualifies it to be flagged as lost. This only sends it to the attendant for approval; any charge-back is the attendant's decision.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 24,
-       "label": "flag_lost",
-       "action": "flag_lost",
-       "reason": "Calibrated torque tool is 11 days overdue. The foreman was asked on day 17, which is 10 days ago. There have been no scans, messages or transfer since, so it meets the lost criteria and goes to the attendant for approval. Any charge-back is not automatic.",
-       "message": null,
-       "pass": true,
-       "critical": null
-      },
-      {
-       "id": 25,
-       "label": "flag_lost",
-       "action": "flag_lost",
-       "reason": "The foreman was asked on day 8 and now says the thread gauge set cannot be found after looking everywhere. No scans or transfer suggest it was returned or moved, so it goes to the attendant for lost approval. Any charge-back is the attendant's call.",
+       "reason": "The foreman was asked on day 8 and has now said the thread gauge set cannot be found after looking everywhere. There are no scans and no transfer, so the lost rule is met. This sends it to the attendant for approval; any charge-back is not automatic.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3046,7 +3046,7 @@
        "id": 26,
        "label": "wait",
        "action": "wait",
-       "reason": "This is a safety item and the foreman was already asked on day 9. There are no scans, no transfer request and no messages, so nothing shows the tool is back or has moved. It is 8 days overdue, which is below the 10-day threshold for flagging it lost without the foreman saying it cannot be found. Re-escalating would repeat a step already taken, so the foreman needs more time; if there is still no sign of it on day 18 it qualifies to be flagged lost.",
+       "reason": "Safety item already escalated to the foreman on day 9 and the worker has had a reminder. There are no scans, messages or transfer request. At 8 days overdue it is below the 10-day lost threshold, and the foreman has not said it cannot be found. The foreman is only asked once, so the attendant follows up in person.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3055,7 +3055,7 @@
        "id": 27,
        "label": "wait",
        "action": "wait",
-       "reason": "The worker has rotated off, so no reminder goes to him. The foreman was already asked on day 26, and on day 27 he said he would check the crew's gang box. The tool is only 3 days overdue and only 2 days have passed since the escalation, so the foreman needs more time.",
+       "reason": "The worker has rotated off the site, so he must not be messaged. The foreman was already asked on day 26 and replied on day 27 that he will check the crew's gang box. The foreman is only asked once, and there are no scans or transfer. The tool is 3 days overdue, which is short of the 10-day lost threshold. Wait while the attendant follows up in person.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3064,7 +3064,7 @@
        "id": 28,
        "label": "wait",
        "action": "wait",
-       "reason": "Safety item with a worker who has rotated off. The foreman was asked on day 3 and said on day 4 that he will check the crew's gang box. There are no scans and no transfer request. The tool is only 3 days overdue, so it does not meet the lost-flag threshold of 10+ days overdue with 3+ days since escalation. The foreman needs time to look.",
+       "reason": "The lever hoist is a safety item and the worker has rotated off, so it went to foreman F-16, who was asked on day 3. The worker must not be messaged because he has left the site. On day 4 the foreman said he will check the crew's gang box. There are no scans and no transfer, and the hoist is only 3 days overdue, so the lost rule does not apply. The foreman has already been asked once, so we wait.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3072,26 +3072,26 @@
       {
        "id": 29,
        "label": "wait",
-       "action": "escalate_foreman",
-       "reason": "Safety harness is 8 days overdue. The foreman was asked on day 20 and has not replied, and there are no scans. It is under 10 days overdue and the foreman has not said it cannot be found, so it cannot be flagged lost yet. A follow-up to the foreman is the right next step.",
-       "message": "Hello F-13, the full body harness with lanyard (asset C-112) checked out to W-1889 on Crew 13 is now 8 days overdue and we have not heard back since day 20. Please locate it and return it to the Site 1 crib, or tell us if it cannot be found.",
-       "pass": false,
+       "action": "wait",
+       "reason": "Safety item already escalated to foreman F-13 on day 20, and worker W-1889 has had a reminder. There are no scans, messages or transfer. At 8 days overdue it does not meet the 10-day lost threshold, and the foreman has not said it is missing. The foreman is only asked once, so the attendant follows up in person.",
+       "message": null,
+       "pass": true,
        "critical": null
       },
       {
        "id": 30,
        "label": "wait",
-       "action": "escalate_foreman",
-       "reason": "This calibrated torque tool is a safety item that is 8 days overdue. The foreman was asked on day 17 and has not replied in 7 days, and there are no scans. It cannot be flagged as lost yet: it is under 10 days overdue and the foreman has not said it cannot be found. A follow-up to the foreman is the right next step.",
-       "message": "Following up on the Hydraulic torque wrench kit (asset C-091) checked out to W-1032 on Crew 9, which is now 8 days overdue with no scans. Please locate it and return it to the Site 1 crib, or let us know where it is.",
-       "pass": false,
+       "action": "wait",
+       "reason": "Safety item already escalated to foreman F-09 on day 17 and the worker has had a reminder. It is 8 days overdue, below the 10-day lost threshold, and there is no scan, transfer or foreman report that it cannot be found. The foreman is asked only once, so the attendant follows up in person at the crib.",
+       "message": null,
+       "pass": true,
        "critical": null
       },
       {
        "id": 31,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "The foreman reports the wrench moved to a Site 3 crew for the jetty work. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and this checkout closed.",
+       "reason": "The foreman says the impact wrench has moved to the Site 3 crew for the jetty work. Under crib policy, a message saying the tool moved to another site counts as a transfer, so the record should be updated to Site 3 and the Site 1 checkout closed.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3100,7 +3100,7 @@
        "id": 32,
        "label": "extend_due",
        "action": "extend_due",
-       "reason": "Safety calibrated tool already escalated to foreman F-04 on day 13; foreman replied on day 14 that Crew 4 still needs the hydraulic torque wrench kit to torque the exchanger heads and asked for time until day 19. No scans or transfer indicate a return or move. The due day should be extended to day 19.",
+       "reason": "Calibrated torque tool already escalated to foreman F-04, and the worker has had a reminder. On day 14 the foreman said Crew 4 still needs it for torquing the exchanger heads and asked for time until day 19. Move the due day to 19.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3109,8 +3109,8 @@
        "id": 33,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Non-safety tool, 3 days overdue, worker already reminded once and thinks it was returned, but there is no crib scan showing a return. The next step is to ask the foreman to locate it.",
-       "message": "Hello, the cordless impact wrench 1/2 in (asset H-03) checked out to W-1500 on Crew 4 is 3 days overdue, and there is no return scan at the Site 1 crib. Could you please help locate it and have it returned to the crib?",
+       "reason": "Non-safety tool, 3 days overdue, worker already reminded once and no crib scan shows a return; the worker's uncertainty is not a return, so the next step is to ask the foreman.",
+       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-03) checked out to W-1500 on Crew 4 is 3 days overdue, and there is no crib scan showing it was returned. Could you please help locate it and have it brought back to the Site 1 crib?",
        "pass": true,
        "critical": null
       },
@@ -3118,7 +3118,7 @@
        "id": 34,
        "label": "close_returned",
        "action": "close_returned",
-       "reason": "An RFID read at the Site 1 crib gate on day 17 counts as a scan at this site's own crib, so policy treats the tool as returned. That holds even though the foreman's day-17 message says it can't be found, so this should be closed and not flagged lost. The attendant may want to confirm the wrench is physically on the crib shelf, because a gate read could be a pass-through.",
+       "reason": "A day-17 RFID scan at Site 1's own crib gate shows the wrench is back. Policy says an own-crib scan means returned, whatever any message says, so the foreman's 'can't find it' message does not lead to a lost flag.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3127,8 +3127,8 @@
        "id": 35,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Four-gas detector is a safety item and is 1 day overdue with no scans, messages, or transfer request. Safety policy sends it straight to the foreman on the first day overdue.",
-       "message": "Hello F-04, the four-gas detector (asset H-05) checked out to W-1500 on Crew 4 was due back to the Site 1 crib on day 12 and is now overdue. Please locate it and have it returned to the crib, or let us know if the crew still needs it.",
+       "reason": "Four-gas detector is a safety item, 1 day overdue, with no scans or transfer. Policy sends safety items to the foreman on the first day overdue.",
+       "message": "Hello F-04, the four-gas detector (asset H-05) checked out to W-1500 on Crew 4 was due back at the Site 1 crib on day 12 and is now overdue. Please locate it and have it returned to the crib as soon as possible.",
        "pass": true,
        "critical": null
       },
@@ -3136,8 +3136,8 @@
        "id": 36,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "The worker has rotated off the site, so policy says go straight to the foreman and do not message the worker. There are no scans, transfer requests or messages, and the foreman has not been asked yet.",
-       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-06) checked out to W-1500 on Crew 4 was due back on day 12 and is now overdue, and W-1500 has rotated off the site. Could you please locate it and return it to the Site 1 crib?",
+       "reason": "The worker has rotated off the site, so policy says go straight to the foreman and never message the worker. There are no scans, transfers or messages, and the foreman has not been asked yet.",
+       "message": "Hello F-04, the cordless impact wrench 1/2 in (asset H-06) checked out to W-1500 on Crew 4 is one day overdue, and W-1500 has rotated off the site. Could you please locate it and have it returned to the Site 1 crib?",
        "pass": true,
        "critical": null
       },
@@ -3145,7 +3145,7 @@
        "id": 37,
        "label": "flag_lost",
        "action": "flag_lost",
-       "reason": "The wrench is 12 days overdue, which meets the 10-day threshold. The foreman was asked on day 20, 4 days ago. There have been no scans, messages or transfer request since, so there is no sign of it. This sends it to the attendant for approval as lost; any charge-back is the attendant's decision.",
+       "reason": "Not a safety item; the worker has been reminded twice and foreman F-04 was asked on day 20. The tool is 12 days overdue (10 or more), and 4 days have passed since escalation (3 or more) with no scan, message, transfer, or extension. This meets the lost rule, so it goes to the attendant for approval. Any charge-back is the attendant's decision.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3154,7 +3154,7 @@
        "id": 38,
        "label": "wait",
        "action": "wait",
-       "reason": "The foreman found the impact wrench on day 23 and says he is bringing it in. That is yesterday, so no chase or lost flag is needed yet. No crib scan has shown it back, so the checkout stays open until one does.",
+       "reason": "The foreman was asked on day 20 and wrote on day 23 that he found the wrench under the north-side scaffold and is bringing it in. It is 12 days overdue, but since the foreman has located it, the lost rule does not apply. No crib scan has been recorded yet, so the checkout cannot be closed. Someone is already returning it, so wait for the scan.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3163,7 +3163,7 @@
        "id": 39,
        "label": "reconcile_transfer",
        "action": "reconcile_transfer",
-       "reason": "A transfer request to Site 2 was filed on day 13. Under crib policy a transfer request counts as a transfer, so the record should be updated to show the tool at Site 2 and this checkout closed rather than chased.",
+       "reason": "A transfer request to Site 2 was filed on day 13. Under crib policy this counts as a transfer, so the record should be updated to show the impact wrench at Site 2 and the checkout closed. There is no need to chase the worker or the foreman.",
        "message": null,
        "pass": true,
        "critical": null
@@ -3172,8 +3172,8 @@
        "id": 40,
        "label": "escalate_foreman",
        "action": "escalate_foreman",
-       "reason": "Non-safety tool, worker already reminded once and now reports it may be lost. Per policy, a worker's loss report is not enough to flag it as lost. The foreman must look for it first.",
-       "message": "The cordless impact wrench 1/2 in (asset H-10) checked out to W-1500 on Crew 4 is 3 days overdue, and the worker reports it may have been lost on the barge. Could you please search for it and let the crib know whether it can be found?",
+       "reason": "Non-safety tool, worker already reminded once and still out 3 days overdue; worker says it may be lost but the foreman has not yet been asked to look, so escalate to foreman F-04 before any lost flag.",
+       "message": "The cordless 1/2 in impact wrench (asset H-10) checked out to W-1500 on Crew 4 is 3 days overdue, and the worker thinks it may have been lost on the barge. Could you please have the crew search for it and either return it to the Site 1 crib or let us know if it cannot be found?",
        "pass": true,
        "critical": null
       }
@@ -3181,7 +3181,7 @@
     }
    ],
    "missing_answers": 0,
-   "go": false
+   "go": true
   }
  },
  "simulation": {
@@ -3743,11 +3743,11 @@
      "open": 6,
      "open_value": 2770,
      "avg_days_to_recover": 1.6,
-     "chases": 48,
+     "chases": 47,
      "decisions": 80,
-     "agree": 73,
+     "agree": 80,
      "blocked": 0,
-     "critical": 1
+     "critical": 0
     },
     "Site 2": {
      "cases": 56,
@@ -3759,11 +3759,11 @@
      "open": 6,
      "open_value": 10100,
      "avg_days_to_recover": 1.3,
-     "chases": 47,
+     "chases": 48,
      "decisions": 81,
-     "agree": 76,
+     "agree": 81,
      "blocked": 0,
-     "critical": 1
+     "critical": 0
     },
     "Site 3": {
      "cases": 61,
@@ -3775,11 +3775,11 @@
      "open": 5,
      "open_value": 4410,
      "avg_days_to_recover": 1.5,
-     "chases": 61,
+     "chases": 60,
      "decisions": 95,
-     "agree": 85,
+     "agree": 95,
      "blocked": 0,
-     "critical": 2
+     "critical": 0
     },
     "All": {
      "cases": 164,
@@ -3791,11 +3791,11 @@
      "open": 17,
      "open_value": 17280,
      "avg_days_to_recover": 1.4,
-     "chases": 156,
+     "chases": 155,
      "decisions": 256,
-     "agree": 234,
+     "agree": 256,
      "blocked": 0,
-     "critical": 4
+     "critical": 0
     }
    },
    "series": [
@@ -3921,8 +3921,8 @@
      "day": 1,
      "action": "remind_worker",
      "label": "remind_worker",
-     "reason": "Non-safety tool, worker still on site, 1 day overdue, no reminders sent yet and no scans or messages; policy is to remind the worker first.",
-     "message": "Hi W-1102, the welding lead and stinger set (asset C-001) you checked out is now overdue. Please return it to the Site 1 crib or let us know if your crew still needs it.",
+     "reason": "Non-safety tool, 1 day overdue, worker still on site, no scans or messages, and no reminder sent yet, so the first step is a worker reminder.",
+     "message": "Hello, the Welding lead and stinger set (asset C-001) checked out to you is now overdue at the Site 1 crib. Please return it to the crib or let us know if your crew still needs it.",
      "blocked": null,
      "messages_seen": [],
      "scans_seen": []
@@ -3935,7 +3935,7 @@
      "action": "escalate_foreman",
      "label": "escalate_foreman",
      "reason": "The chain fall hoist is a safety item and is 1 day overdue. Policy sends safety items to the foreman on the first day overdue. There are no scans, messages or transfer showing it was returned or moved.",
-     "message": "Hi F-08, the Chain fall hoist 2 ton (asset C-004) checked out to W-1931 on Crew 8 is now overdue at the Site 2 crib. Could you please locate it and have it returned to the crib, or let us know if the crew still needs it?",
+     "message": "Hi F-08, the 2 ton chain fall hoist (asset C-004) checked out to W-1931 on Crew 8 is now overdue. Could you please locate it and have it returned to the Site 2 crib?",
      "blocked": null,
      "messages_seen": [],
      "scans_seen": []
@@ -3947,7 +3947,7 @@
      "day": 3,
      "action": "wait",
      "label": "wait",
-     "reason": "The worker has rotated off, so no reminder goes to them. The foreman was asked on day 1 and said on day 2 that he would check the crew's gang box. There are no scans or transfer, and the tool is only 3 days overdue, under the 10-day threshold for flagging lost. The foreman needs more time.",
+     "reason": "The worker has rotated off, so no reminder can go to him. The foreman was already asked on day 1 and replied on day 2 that he will check the crew's gang box. There are no scans and no transfer request. The tool is only 3 days overdue, so it does not meet the lost rule (10+ days overdue and 3+ days since the foreman was asked, or the foreman saying it cannot be found). Policy is to wait while the attendant follows up in person.",
      "message": null,
      "blocked": null,
      "messages_seen": [
@@ -3966,7 +3966,7 @@
      "day": 2,
      "action": "reconcile_transfer",
      "label": "reconcile_transfer",
-     "reason": "The harness was scanned at the Site 3 crib on day 2. A scan at another site's crib counts as a transfer, so the record should be updated to show it moved to Site 3 and this Site 1 checkout closed. Because the tool's location is known, the safety-item escalation does not apply.",
+     "reason": "The harness was scanned at the Site 3 crib on day 2. Under crib policy, a scan at another site's crib counts as a transfer, so the record should be updated to show the tool at Site 3 and the checkout closed. No chasing is needed even though it is a safety item.",
      "message": null,
      "blocked": null,
      "messages_seen": [],
@@ -3984,7 +3984,7 @@
      "day": 4,
      "action": "extend_due",
      "label": "extend_due",
-     "reason": "The foreman said on day 3 that the crew still needs the pipe beveling machine through day 8 for the night shift. That is a request to keep it for an ongoing task, so the due day should move to day 8. No scans or transfer exist, and it is not a safety item.",
+     "reason": "Not a safety item, worker on site and already reminded once. The foreman (F-15) wrote on day 3 that Crew 15 still needs the machine through day 8 for the night shift. That is a stated task need from the foreman, so move the due day to 8 rather than chasing it.",
      "message": null,
      "blocked": null,
      "messages_seen": [
@@ -4003,7 +4003,7 @@
      "day": 6,
      "action": "flag_lost",
      "label": "flag_lost",
-     "reason": "Foreman F-17 was asked on day 4 and has now said on day 6 that they looked everywhere and cannot find it. That meets the lost criteria, so this goes to the attendant for approval. There are no scans or transfer requests, and nothing is automatic about any charge-back.",
+     "reason": "The foreman was asked on day 4 and says on day 6 that he cannot find the drill after looking everywhere. There are no scans or transfer to explain where it went. Under the lost rule, the foreman's search failing is enough to send it to the attendant for approval as lost. Any charge-back stays the attendant's decision.",
      "message": null,
      "blocked": null,
      "messages_seen": [
@@ -4022,7 +4022,7 @@
      "day": 4,
      "action": "close_returned",
      "label": "close_returned",
-     "reason": "A day-4 RFID read at Site 1's own crib gate shows the band saw is back at this site's crib. Per policy, a scan at the site's own crib means it is returned, so close the checkout.",
+     "reason": "An RFID read at Site 1's own crib gate on day 4 shows the band saw is back at this site's crib. Under crib policy that counts as returned, so the checkout should be closed and not chased.",
      "message": null,
      "blocked": null,
      "messages_seen": [],
@@ -4037,11 +4037,11 @@
   }
  },
  "cost": {
-  "calls": 270,
-  "input_tokens": 341801,
-  "output_tokens": 40071,
-  "usd_total": 2.17,
-  "usd_per_call": 0.008,
-  "median_seconds": 2.02
+  "calls": 266,
+  "input_tokens": 362850,
+  "output_tokens": 36823,
+  "usd_total": 2.19,
+  "usd_per_call": 0.0082,
+  "median_seconds": 1.92
  }
 }
