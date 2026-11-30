@@ -41,6 +41,10 @@ Crib policy:
   first day overdue. So does any tool whose worker has rotated off the site; never message a
   worker who has left.
 - Otherwise remind the worker first, then escalate to the foreman if it is still out.
+- If a safety item is already with the foreman and the worker (still on site) has had no reminder,
+  send the worker one reminder too.
+- The foreman is asked once. After that, wait (the attendant follows up in person at the crib)
+  until the tool is back, moved, extended, or meets the lost rule below.
 - Flag as lost only when the foreman has been asked and either says it cannot be found, or the tool
   is 10 or more days overdue and 3 or more days have passed since the foreman was asked with no
   sign of it. A worker saying it is lost is not enough until the foreman has looked.
@@ -63,7 +67,9 @@ SCHEMA = {
 
 
 def key(view: dict) -> str:
-    return hashlib.sha256(json.dumps(view, sort_keys=True).encode()).hexdigest()[:16]
+    """Cache key: the case view plus the system prompt, so a prompt change re-asks Claude."""
+    blob = SYSTEM + json.dumps(view, sort_keys=True)
+    return hashlib.sha256(blob.encode()).hexdigest()[:16]
 
 
 def render(view: dict) -> str:
