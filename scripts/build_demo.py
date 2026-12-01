@@ -222,7 +222,7 @@ def build() -> str:
 <title>Tool recovery agent</title>
 <meta name="description" content="{E(desc)}">
 {CSS}
-.result{{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;padding:20px 24px 24px}}
+.result{{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;padding:20px 24px 24px}}
 .result .seg{{margin:0 0 14px}}
 @media (max-width:560px){{.result .seg{{border-radius:14px;display:grid;grid-template-columns:1fr 1fr;gap:4px}}.result .seg button{{text-align:center}}}}
 .rhead{{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;margin:0 0 14px}}
